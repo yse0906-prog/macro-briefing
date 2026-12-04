@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-05",
+ "type": "weekly",
+ "period": {
+  "from": "2026-11-30",
+  "to": "2026-12-04"
+ },
+ "published_at": "2026-12-05T07:00:00+09:00",
+ "headline": "美 고용쇼크·OpenAI 매출미스에도 증안펀드發 코스피 주간 +6.6%",
+ "summary": [
+  "증권시장안정펀드(증안펀드) 10조7,600억원 캐피탈콜 집행과 美 ISM 지표 호조·엔비디아 GTC·BAAJA 법안 기대에 코스피는 11/30~12/3 나흘 연속 올라 5,518까지 뛰었지만, 12/4 OpenAI의 11월 매출이 내부 목표에 못 미쳤다는 보도와 美 고용쇼크가 겹치며 매도 사이드카 속에 -5.01%(5,241) 급락해 주간 기준 +6.63%로 마감했다.",
+  "美 11월 비농업고용은 -6천명(예상 +9만명)으로 집계돼 9월·10월 수치까지 합쳐 총 7만8천명 하향 조정됐지만 실업률은 4.0%(예상 4.1%)로 오히려 개선됐고, ISM 제조업(55.4)·서비스업(55.8)·JOLTS 구인(773.9만건)은 모두 예상을 웃돌아 12월 FOMC의 25bp 인상 확률(CME FedWatch·Kalshi/Polymarket 평균)은 11/27 98%에서 12/4 97%로 거의 유지됐다.",
+  "원/달러는 11/30 서울장 종가 1,324.8원으로 전주 대비 강세 출발했다가 주 중반 1,326원대에서 오르내렸고, 코스피·코스닥의 금요일 급락과 함께 외국인은 7거래일 만에 순매도로 전환했지만 주간 누적으로는 약 4.7조원 순매수를 유지했다."
+ ],
+ "releases": [
+  {
+   "series": "PAYEMS",
+   "name": "비농업 고용 (11월)",
+   "release_date": "2026-12-04",
+   "period": "2026-11-01",
+   "consensus": 90000,
+   "consensus_source": 2,
+   "impact": "negative",
+   "interpretation": "비농업 고용이 -6천명으로 집계되며 예상(+9만명)을 크게 밑돌고 9월·10월 수치까지 총 7만8천명 하향 조정돼, 노동시장 냉각 우려가 커지며 발표 직후 나스닥·S&P500이 동반 하락 출발했다."
+  },
+  {
+   "series": "UNRATE",
+   "name": "실업률 (11월)",
+   "release_date": "2026-12-04",
+   "period": "2026-11-01",
+   "consensus": 4.1,
+   "consensus_source": 3,
+   "impact": "neutral",
+   "interpretation": "실업률은 4.0%로 예상(4.1%)보다 낮았지만 이는 고용이 늘어서가 아니라 경제활동참가율이 0.1%p 낮아지며 노동력 자체가 17만8천명 줄어든 영향이어서, 시장은 이를 긍정적 신호로 받아들이지 않았다."
+  },
+  {
+   "series": "ICSA",
+   "name": "신규 실업수당 청구 (11/28 종료주)",
+   "release_date": "2026-12-03",
+   "period": "2026-11-28",
+   "consensus": null,
+   "consensus_source": null,
+   "impact": "neutral",
+   "interpretation": "신규 실업수당 청구는 18만1천건으로 전주(19만1천건)보다 줄어 노동시장이 아직 급격히 무너지지는 않았음을 보였지만, 같은 날 공개된 비농업고용 쇼크에 가려 시장의 주목을 받지 못했다."
+  },
+  {
+   "series": "JTSJOL",
+   "name": "JOLTS 구인 (10월)",
+   "release_date": "2026-12-01",
+   "period": "2026-10-01",
+   "consensus": 7460000,
+   "consensus_source": 9,
+   "actual": 7739000,
+   "previous": 7525000,
+   "actual_source": 9,
+   "unit": "명",
+   "impact": "positive",
+   "interpretation": "구인 건수가 773.9만건으로 예상(746만건)과 전월(752.5만건)을 모두 웃돌아 노동시장이 아직 견조하다는 신호로 해석됐고, 이날 코스피·반도체주 랠리와도 맥을 같이했다."
+  },
+  {
+   "series": "ISM_MFG",
+   "name": "ISM 제조업 PMI (11월)",
+   "release_date": "2026-12-01",
+   "period": "2026-11-01",
+   "consensus": 55.0,
+   "consensus_source": 7,
+   "actual": 55.4,
+   "previous": 55.5,
+   "actual_source": 7,
+   "unit": "pt",
+   "impact": "positive",
+   "interpretation": "ISM 제조업 PMI가 55.4로 예상(55.0)을 웃돌며 확장세를 이어가, 美 반도체주 랠리와 국내 KRX반도체지수 강세를 뒷받침했다."
+  },
+  {
+   "series": "ISM_SERVICES",
+   "name": "ISM 서비스업 PMI (11월)",
+   "release_date": "2026-12-03",
+   "period": "2026-11-01",
+   "consensus": 54.5,
+   "consensus_source": 8,
+   "actual": 55.8,
+   "previous": 54.5,
+   "actual_source": 8,
+   "unit": "pt",
+   "impact": "positive",
+   "interpretation": "ISM 서비스업 PMI가 55.8로 전월(54.5)과 예상(54.5)을 모두 웃돌아 美 서비스업 경기가 견조함을 보여, 같은 날 BAAJA 법안 기대와 함께 위험선호를 지지했다."
+  }
+ ],
+ "fomc": {
+  "next_meeting": {
+   "date": "2026-12-09",
+   "announce_kst": "2026-12-10T04:00:00+09:00",
+   "probabilities": [
+    {"outcome": "hike25", "pct": 97},
+    {"outcome": "hold", "pct": 3}
+   ],
+   "probabilities_week_ago": [
+    {"outcome": "hike25", "pct": 98},
+    {"outcome": "hold", "pct": 2}
+   ],
+   "view": "hike25",
+   "confidence": "high",
+   "rationale": [
+    "11월 비농업고용이 -6천명으로 큰 서프라이즈를 냈지만, ISM 제조업(55.4)·서비스업(55.8)·JOLTS 구인(773.9만건)이 모두 예상을 웃돌아 경기 과열 우려가 완전히 해소되지 않았고, CME FedWatch·Kalshi/Polymarket 평균 12월 25bp 인상 확률은 11/27 98%에서 12/4 97%로 거의 유지됐다.",
+    "로이터 설문에 응한 이코노미스트 다수(BMO 라이언 린겐, 스파르탄 피터 카르딜로, 노스라이트 크리스 자카렐리 등)는 이번 고용쇼크가 12월 인상 자체를 되돌리기엔 부족하다고 평가했지만, 아폴로의 토르스텐 슬록은 \"연준이 다음 주 금리를 올려야 한다는 게 더는 자명하지 않다\"며 반대 의견을 냈다.",
+    "다만 2027년 추가 인상 경로에 대한 베팅은 이번 고용쇼크 이후 줄어, 12월 인상 자체보다는 그 이후 속도에 대한 시장의 판단이 더 크게 흔들렸다."
+   ],
+   "watch_points": [
+    "12/10일 발표될 11월 CPI(한국시간 12/10 밤 10시30분)",
+    "12/8~9일 FOMC 점도표상 2027년 인상 경로",
+    "12월 FOMC 기자회견에서 워시 의장이 이번 고용쇼크를 어떻게 평가하는지"
+   ]
+  },
+  "last_meeting": {
+   "date": "2026-10-28",
+   "decision": "hold",
+   "range": [3.75, 4.0],
+   "vote": {"for": 10, "against": 2},
+   "tone": 0.6,
+   "statement_points": [
+    "경제활동은 견고한 속도로 확장 중이다(9월 '완만한'에서 상향)",
+    "인플레이션은 여전히 높은 수준이며, 위원회는 가격 안정을 달성할 것이다",
+    "11/18 공개된 의사록에 따르면 동결은 '아슬아슬한' 결정이었고 일부 위원은 25bp 인상을 지지했다"
+   ],
+   "press_conference": "워시 의장은 \"정치는 이번 결정에 어떤 역할도 하지 않았다\"며 트럼프 대통령 등의 인하 압박 질문에 선을 그었고, \"확고한 결론이 있었다면 크게 알렸을 것\"이라며 사전 forward guidance를 자제하는 기조를 재확인했다. 이번 주(11/30~12/4)에는 새 FOMC 회의가 없어 이 10/28 회의 내용이 그대로 유지된다."
+  }
+ },
+ "market_impact": [
+  {
+   "asset": "us_equities",
+   "direction": "down",
+   "text": "S&P500은 FRED 기준 11/27 7,297.49에서 12/3 7,405.98까지 美 ISM 지표 호조에 힘입어 올랐으나(+1.49%), 12/4 OpenAI 매출 미스 보도와 고용쇼크가 겹치며 개장 직후 나스닥 -1.3%·S&P500 -0.7%로 출발했다. 12/4 정규장 종가는 이번 조사 시점(한국시간 12/5 오전)에 아직 확인되지 않았다."
+  },
+  {
+   "asset": "us_rates",
+   "direction": "up",
+   "text": "美 10년물 국채금리는 ISM 서프라이즈를 반영해 11/27 4.94%에서 12/3 5.08%까지 올랐다가, 12/4 고용쇼크 발표 직후 약 4.99~5.04%로 소폭 되돌림이 나타났다. 2년물도 11/27 4.69%에서 12/3 4.86%까지 올랐다가 발표 후 4.78~4.81%로 내렸다."
+  },
+  {
+   "asset": "usd",
+   "direction": "down",
+   "text": "달러인덱스(ICE DXY)는 고용쇼크 발표 직후 0.2% 내린 104.86을 기록했다. 12월 인상 확률 자체는 97%로 높게 유지됐지만, 2027년 추가 인상 경로에 대한 베팅이 줄어든 영향으로 풀이된다."
+  },
+  {
+   "asset": "krw",
+   "direction": "down",
+   "text": "원/달러는 11/27(전주 금요일) 1,343.9원에서 11/30(월) 서울장 종가 1,324.8원으로 내렸고(원화 강세), 12/1(화)에는 야간장 1,326.0원·NDF 1,325.2원 수준에서 움직였다. 12/4 금요일의 코스피 급락·외국인 순매도가 환율에 미친 영향은 이번 조사로 확인하지 못했다."
+  }
+ ],
+ "fx": {
+  "headline": "월~화 원화 강세 출발 후 주중 횡보, 금요일 코스피 급락·외국인 순매도 전환이 변수",
+  "numbers": [
+   {"text": "원/달러 11/30(월) 서울장 종가 1,324.8원(전일 대비 -13.1원)", "source": 10},
+   {"text": "원/달러 12/1(화) 야간 종가 1,326.0원, NDF 1,325.2원", "source": 10},
+   {"text": "코스피 주간(11/30~12/4) 외국인 순매수 합산 약 +4.7조원(금요일 1조3,378억원 순매도 포함)", "source": 5},
+   {"text": "한미 기준금리 상단 기준 격차 0.75%p(한은 3.25% vs 美 3.75~4.00%, 변동 없음)", "source": 11}
+  ],
+  "drivers": [
+   {
+    "factor": "증안펀드 집행·외국인 순매수(11/30~12/3)",
+    "effect": "krw_strong",
+    "text": "나흘간 이어진 코스피 랠리와 외국인 매수세가 원화 강세 요인으로 작용했다."
+   },
+   {
+    "factor": "美 11월 고용쇼크(-6천명)發 달러 약세",
+    "effect": "krw_strong",
+    "text": "달러인덱스가 0.2% 내리며 원화에는 상대적으로 우호적인 신호였다."
+   },
+   {
+    "factor": "OpenAI 매출 미스發 AI 투심 악화·코스피 급락(12/4)",
+    "effect": "krw_weak",
+    "text": "금요일 코스피·코스닥이 동반 급락하며 외국인이 7거래일 만에 순매도로 전환해 원화에 부담을 줬다."
+   },
+   {
+    "factor": "12월 FOMC 25bp 인상 확률(97%) 유지",
+    "effect": "krw_weak",
+    "text": "한미 금리차가 12/9~10일 FOMC 이후 1.00%p로 벌어질 가능성이 여전히 남아 있다."
+   }
+  ],
+  "hedge": "한미 기준금리 격차는 이번 주 0.75%p로 변동이 없었지만, 12월 FOMC에서 25bp 인상이 현실화되면 격차가 1.00%p로 벌어져 환헤지 비용(스왑포인트) 부담이 다시 커질 수 있다.",
+  "flows": "코스피 외국인 순매수는 11/30 +3조1,736억원, 12/1 +925억원, 12/2 +8,056억원, 12/3 +1조1,501억원으로 나흘 연속 이어지다 12/4 -1조3,378억원 순매도로 전환해, 주간 합산으로는 약 +4.7조원을 유지했다. 국민연금과 한국은행 간 외환스와프(한도 650억달러)는 2026년 말까지로 연장된 상태가 그대로 유지되고 있다.",
+  "watch_next": [
+   "12/8~9일 FOMC 결과 및 점도표",
+   "12/10일 11월 CPI 발표"
+  ]
+ },
+ "institution_impact": [
+  {
+   "institution": "securities",
+   "text": "美 10년물이 주중 급등했다가 고용쇼크로 되돌림이 나타나는 등 금리 변동성이 컸고, 코스피 매수·매도 사이드카가 같은 주에 모두 발동되며 거래대금도 크게 늘었다.",
+   "points": [
+    {
+     "topic": "trading",
+     "direction": "mixed",
+     "text": "美 10년물이 11/27 4.94%에서 12/3 5.08%까지 오른 뒤 12/4 발표 후 4.99~5.04%로 되돌려, 주중 보유했던 채권 포지션의 평가손익은 금리 경로에 따라 방향이 갈렸다.",
+     "source": null
+    },
+    {
+     "topic": "brokerage",
+     "direction": "positive",
+     "text": "11/30·12/3(매수)과 12/4(매도) 세 차례 사이드카가 발동될 정도로 거래가 몰려, 거래대금 자체는 전주보다 크게 늘었을 것으로 추정된다.",
+     "source": 5
+    },
+    {
+     "topic": "ib",
+     "direction": "negative",
+     "text": "12월 25bp 인상 확률이 97%로 높게 유지돼 단기 발행금리 부담이 이어졌다.",
+     "source": 11
+    },
+    {
+     "topic": "wm",
+     "direction": "positive",
+     "text": "KB 주택가격 전망지수가 1년4개월 만에 하락 우세로 전환된 점은 [[+부동산 대신 확정금리 상품으로]] 대기자금이 이동할 유인을 키운다.",
+     "source": 12
+    }
+   ]
+  },
+  {
+   "institution": "lp",
+   "text": "美 장기금리가 주중 오른 뒤 고용쇼크로 되돌려지는 변동성이 커, 보험사 듀레이션 갭의 부호에 따라 순자산 영향이 갈리는 흐름이 이어졌다.",
+   "points": [
+    {
+     "topic": "duration_gap",
+     "direction": "mixed",
+     "text": "美 10년물이 11/27 4.94%에서 12/3 5.08%까지 오른 뒤 12/4 발표 후 소폭 내려, **듀레이션 갭이 음(−)인 보험사는** 주중 금리 상승이 순자산에 우호적이었고 **갭이 양(+)인 보험사는** 반대로 부담이 커지는 구간이 반복됐다. 업권 전체 갭 부호를 확인할 자료가 없어 direction은 mixed로 둔다.",
+     "source": null
+    },
+    {
+     "topic": "kics",
+     "direction": "neutral",
+     "text": "가장 최근 확인된 수치는 6월 말 기준 경과조치 적용 후 215.2%(생보 206.8%·손보 230.9%)이며, 9월 말 기준 수치는 이번 주에도 공개되지 않았다. 1~9월 누적 생보·손보 22·30곳 순이익은 10조4,087억원으로 전년 동기 대비 7.8% 줄었다(생보 -19.5%, 손보 +0.9%).",
+     "source": 13
+    },
+    {
+     "topic": "allocation",
+     "direction": "neutral",
+     "text": "한미 기준금리 격차가 0.75%p로 이번 주 변동이 없어, 환헤지 후 수익률 기준 국내 장기채 대비 해외채권의 상대 매력에도 뚜렷한 변화는 없었다.",
+     "source": 11
+    },
+    {
+     "topic": "fx_hedge",
+     "direction": "neutral",
+     "text": "국민연금-한국은행 외환스와프(한도 650억달러, 2026년 말까지 연장)는 이번 주에도 변동 없이 유지됐고, 12월 FOMC 이후 금리차가 벌어지면 환헤지 비용이 다시 커질 수 있다.",
+     "source": 14
+    }
+   ]
+  },
+  {
+   "institution": "gp",
+   "text": "코스피·코스닥이 나흘 연속 오른 뒤 하루 만에 급락하는 변동성이 커, 반도체·AI 비중이 높은 주식형 펀드의 평가액도 같은 폭으로 출렁였다.",
+   "points": [
+    {
+     "topic": "flows",
+     "direction": "positive",
+     "text": "외국인 코스피 순매수가 주간 합산 약 +4.7조원으로 금요일의 순매도 전환을 상쇄하고도 매수 우위를 지켜, 주식형 자금의 단기 유입 신호로 볼 수 있다.",
+     "source": 5
+    },
+    {
+     "topic": "fees",
+     "direction": "mixed",
+     "text": "코스피가 11/30~12/3 나흘 연속(+6.21%~+3.17%) 오른 뒤 12/4 -5.01%로 급락해, 반도체·AI 비중이 높은 주식형 펀드의 AUM 평가액도 같은 폭으로 출렁였을 것으로 추정된다.",
+     "source": 5
+    },
+    {
+     "topic": "products",
+     "direction": "positive",
+     "text": "KB 주택가격 전망지수가 1년4개월 만에 100 아래로 떨어진 점은 부동산 대신 금융상품으로 자금이 이동할 유인을 만들어, 안정형·확정금리 상품에 대한 수요가 커질 수 있다.",
+     "source": 12
+    },
+    {
+     "topic": "alternatives",
+     "direction": "mixed",
+     "text": "WTI·브렌트유가 금요일 1%대 내렸지만 주간 기준으로는 브렌트유가 오히려 오르는 등 에너지 관련 PE 딜 밸류에이션 방향이 엇갈렸고, 美 모기지금리가 7.31%에서 7.37%로 올라 부동산 관련 인수금융은 여전히 보수적으로 접근해야 하는 구간이 이어지고 있다.",
+     "source": 15
+    }
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "기본 · 12월 25bp 인상 유지",
+   "probability": 70,
+   "text": "CME FedWatch·Kalshi/Polymarket 평균 기준 25bp 인상 확률이 97%로 여전히 거의 완전히 반영돼 있고, ISM 제조업·서비스업·JOLTS가 모두 예상을 웃돈 만큼 이번 고용쇼크 하나로 12월 인상이 뒤집히긴 어렵다는 게 다수 애널리스트의 평가다."
+  },
+  {
+   "name": "노동시장 급랭發 동결 선회",
+   "probability": 22,
+   "text": "아폴로 토르스텐 슬록처럼 \"인상이 더는 자명하지 않다\"는 소수 의견대로, 9·10·11월 고용이 연속 하향 조정되고 노동력 자체가 줄어드는 추세가 확인되면 Fed가 12월 인상을 보류할 가능성도 배제할 수 없다."
+  },
+  {
+   "name": "매파 서프라이즈·50bp 인상",
+   "probability": 8,
+   "text": "ISM 지표가 예상보다 더 뜨겁게 나오고 11월 CPI(12/10)까지 추가로 서프라이즈를 내면, 50bp 인상 베팅이 다시 힘을 받을 수 있지만 이번 주 약한 고용지표가 그 가능성을 낮추는 쪽으로 작용했다."
+  }
+ ],
+ "interview_insights": [
+  {
+   "question": "11월 비농업고용이 -6천명으로 크게 미스했는데도 실업률은 4.0%로 개선되고 12월 인상 확률도 97%로 거의 유지된 이유는?",
+   "answer_points": "실업률 개선이 고용 증가가 아니라 노동력 자체의 축소(참가율 하락)에서 왔다는 점과, ISM 제조업·서비스업·JOLTS가 모두 서프라이즈를 내며 경기 과열 우려를 상쇄했다는 점을 짚는다."
+  },
+  {
+   "question": "같은 주에 비농업고용 쇼크와 ISM 서프라이즈가 동시에 나온 것을 연준은 어떻게 저울질할까?",
+   "answer_points": "고용(하드 데이터)과 ISM(서베이 기반 소프트 데이터)의 괴리, 그리고 연준이 듀얼 매데이트 중 인플레이션에 더 무게를 두고 있다는 점(아폴로 슬록 vs 다수 애널리스트 견해 차)을 설명한다."
+  },
+  {
+   "question": "증안펀드 집행으로 나흘 연속 올랐던 코스피가 OpenAI 매출 미스 보도 하나에 금요일 5% 넘게 급락한 이유는?",
+   "answer_points": "정책 변수(증안펀드)가 지수 하단을 지지하는 힘과, AI 밸류에이션에 대한 시장의 민감도가 여전히 매우 높다는 점이 충돌한 결과로 설명한다."
+  }
+ ],
+ "sources": [
+  {"id": 1, "title": "Employment Situation — November 2026 (U.S. Bureau of Labor Statistics)", "url": "https://www.bls.gov/news.release/empsit.nr0.htm", "accessed": "2026-12-05"},
+  {"id": 2, "title": "United States Non Farm Payrolls (Trading Economics)", "url": "https://tradingeconomics.com/united-states/non-farm-payrolls", "accessed": "2026-12-05"},
+  {"id": 3, "title": "United States Unemployment Rate (Trading Economics)", "url": "https://tradingeconomics.com/united-states/unemployment-rate", "accessed": "2026-12-05"},
+  {"id": 4, "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November (CNBC, 2026-12-04)", "url": "https://cnbc.com/2026/12/04/jobs-report-november-2026-.html", "accessed": "2026-12-05"},
+  {"id": 5, "title": "Soft November jobs report complicates Fed math (Reuters via Investing.com, 2026-12-04)", "url": "https://au.investing.com/news/economic-indicators/soft-november-jobs-report-complicates-fed-math-4814034", "accessed": "2026-12-05"},
+  {"id": 6, "title": "US FX WRAP: Dollar hit by weak jobs report as risk events await (Newsquawk, 2026-12-04)", "url": "https://www.newsquawk.com/headlines/us-fx-wrap-dollar-hit-by-weak-jobs-report-as-risk-events-await", "accessed": "2026-12-05"},
+  {"id": 7, "title": "United States Manufacturing PMI (Trading Economics)", "url": "https://tradingeconomics.com/united-states/manufacturing-pmi", "accessed": "2026-12-05"},
+  {"id": 8, "title": "United States Non Manufacturing PMI / ISM Services (Trading Economics)", "url": "https://tradingeconomics.com/united-states/non-manufacturing-pmi", "accessed": "2026-12-05"},
+  {"id": 9, "title": "United States Job Offers / JOLTS (Trading Economics)", "url": "https://tradingeconomics.com/united-states/job-offers", "accessed": "2026-12-05"},
+  {"id": 10, "title": "[환율 전망] 달러는 연준빨, 원화는 수출빨 (KB Think FX daily, 2026-12-01)", "url": "https://kbthink.com/investment/fx/daily/261201.html", "accessed": "2026-12-05"},
+  {"id": 11, "title": "Fed Decision Odds Snapshot (defirate.com, Kalshi/Polymarket average, Dec 9 meeting, as of 2026-12-04)", "url": "https://defirate.com/odds/fed-decision/snapshot/latest/", "accessed": "2026-12-05"},
+  {"id": 12, "title": "서울 매매가격 전망 1년 4개월 만에 하락 우세로 전환 (2026-11-29)", "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1446533", "accessed": "2026-12-05"},
+  {"id": 13, "title": "3분기 누적 순익 10조4천억원…생보 19.5%↓·손보 0.9%↑ / 6월말 보험사 지급여력비율 215.2%", "url": "https://biz.sbs.co.kr/amp/article/20000334973", "accessed": "2026-12-05"},
+  {"id": 14, "title": "국민연금 외환스와프, 한국은행과 계약 기한 2026년 말까지 연장", "url": "https://www.blockmedia.co.kr/archives/828025", "accessed": "2026-12-05"},
+  {"id": 15, "title": "Mortgage News Daily: 30 Year Fixed daily rate survey", "url": "https://www.mortgagenewsdaily.com/mortgage-rates/30-year-fixed", "accessed": "2026-12-05"},
+  {"id": 16, "title": "United States Fed rate hike odds — podcast card (24/7 Wall St., 2026-11-27)", "url": "https://247wallst.com/cards/the-rate-debate-has-flipped-mold-frames-december-as-a-hike-podcast-episode-01m8f2qge2601b7d44j1bvsqmq", "accessed": "2026-12-05"}
+ ]
+}
