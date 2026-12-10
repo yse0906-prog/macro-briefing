@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-10",
+ "type": "event",
+ "published_at": "2026-12-10T20:20:00+09:00",
+ "headline": "연준, 12월 FOMC서 0.25%p 추가 인상…4.00~4.25%로",
+ "summary": [
+  "연준은 12/9(현지시간) FOMC에서 기준금리를 0.25%p 올려 4.00~4.25%로 결정했다(12-0 전원 찬성, 반대 없음), 9월 인상 이후 올해 두 번째 인상이다[1][2][3].",
+  "새 점도표(SEP)는 2027년 말 금리 전망 중앙값을 9월 4.1%에서 4.6%로 올렸고, 핵심 PCE 전망도 2.5%에서 2.7%로 상향했다[4].",
+  "워시 의장은 기자회견에서 노동시장이 완전고용에 가깝고 전반적 금융여건이 타이트하다고 보기 어렵다고 말해 매파적 메시지를 냈고, 발표 직후 다우·S&P500·나스닥은 각각 -0.8%, -0.8%, -0.7%로 하락했다[4]."
+ ],
+ "fomc": {
+  "last_meeting": {
+   "date": "2026-12-09",
+   "decision": "hike25",
+   "range": [4.0, 4.25],
+   "vote": {"for": 12, "against": 0},
+   "tone": 0.88,
+   "statement_points": [
+    "경제활동은 강한 속도로 확장하고 있다[1]",
+    "인플레이션은 여전히 높은 수준이다[1]",
+    "이번 조치는 인플레이션의 2% 목표 복귀를 시의성 있게 지원할 것이다[1]"
+   ],
+   "press_conference": "워시 의장은 \"인플레이션 상황이 악화되고 있다고 보지 않는다\"면서도 추가 조치가 필요했다고 설명했다. 노동시장을 완전고용에 근접한 상태로 평가했고, 전반적 금융여건을 타이트하다고 보기 어렵다고 말해 매파적으로 해석됐다. 2027년 자신의 점도표는 제출하지 않겠다며 \"다른 방식\"을 예고했다[4]."
+  }
+ },
+ "market_impact": [
+  {
+   "asset": "us_equities",
+   "direction": "down",
+   "text": "발표 직후(현지시간) 다우존스가 약 419포인트(-0.8%), S&P500이 -0.8%, 나스닥이 -0.7%로 하락했다(정규장 마감 수치는 이번 조사로 확인하지 못했다)[4]."
+  },
+  {
+   "asset": "us_rates",
+   "direction": null,
+   "text": "2027년 말 금리 전망이 4.1%→4.6%로 상향돼[4] 장기물에 상승 압력을 주는 신호지만, 발표 직후 10년물·2년물의 실제 변동은 이번 조사로 확인하지 못했다."
+  },
+  {
+   "asset": "usd",
+   "direction": null,
+   "text": "정책금리 인상과 매파적 점도표는 통상 달러 강세 요인이지만, 발표 직후 달러인덱스의 실제 변동은 이번 조사로 확인하지 못했다."
+  },
+  {
+   "asset": "krw",
+   "direction": null,
+   "text": "9월 인상 때는 원/달러가 1,380원대로 밀려 3주 최저치를 기록한 전례가 있어[5] 이번에도 약세 압력이 예상되지만, 12/9 발표 직후 서울환시 실제 반응은 이번 조사로 확인하지 못했다."
+  }
+ ],
+ "institution_impact": [
+  {
+   "institution": "securities",
+   "text": "정책금리가 4.00~4.25%로 오르고 2027년 점도표 중앙값도 4.6%로 높아져[4] 채권 운용·조달 환경에 부담이 커지는 방향이지만, 발표 직후 실제 거래 반응은 확인하지 못했다.",
+   "points": [
+    {
+     "topic": "trading",
+     "direction": "negative",
+     "text": "2027년 말 금리 전망이 4.1%→4.6%로 상향돼[4] 장기 국채 보유분의 평가손 압력이 커질 수 있는 환경이지만, 발표 직후 국채 금리의 실제 변동은 확인하지 못했다.",
+     "source": 4
+    },
+    {
+     "topic": "brokerage",
+     "direction": "neutral",
+     "text": "발표 직후(현지시간 오후 2시대) 거래대금·투자자별 매매 수치는 아직 집계되지 않아 확인하지 못했다.",
+     "source": null
+    },
+    {
+     "topic": "ib",
+     "direction": "negative",
+     "text": "기준금리 인상과 함께 주요 은행 프라임레이트가 7.25%로 동반 상승해[3] 단기 조달비용(RP)과 DCM 발행금리에 부담 요인이다.",
+     "source": 3
+    },
+    {
+     "topic": "wm",
+     "direction": "positive",
+     "text": "초과지준이자(IORB)가 4.15%로 오르며[2] 단기 확정금리 상품의 매력은 당분간 유지되거나 커질 수 있다.",
+     "source": 2
+    }
+   ]
+  },
+  {
+   "institution": "lp",
+   "text": "금리 상승기에는 보험사 듀레이션 갭의 부호에 따라 순자산 영향이 반대로 갈리고, 한미 금리차가 다시 벌어지는 방향이어서 환헤지 비용 부담이 커질 수 있다.",
+   "points": [
+    {
+     "topic": "duration_gap",
+     "direction": "mixed",
+     "text": "**듀레이션 갭이 음(−)인 보험사는** 이번 금리 상승이 순자산에 우호적이고, **갭이 양(+)인 보험사는** 반대로 부담이 커진다. 업권 전체 갭 부호를 출처로 확인하지 못해 direction은 mixed로 둔다.",
+     "source": null
+    },
+    {
+     "topic": "kics",
+     "direction": "neutral",
+     "text": "가장 최근 확인된 수치는 6월 말 기준 K-ICS 215.2%이며, 이후 최신 수치는 이번 조사로 확인하지 못했다.",
+     "source": null
+    },
+    {
+     "topic": "allocation",
+     "direction": "negative",
+     "text": "미 기준금리가 4.00~4.25%로 다시 오르며[1] 한미 금리차가 재차 벌어지는 환경이 됐고, 환헤지 후 수익률 기준으로는 해외채권의 상대 매력이 낮아지는 방향이다.",
+     "source": 1
+    },
+    {
+     "topic": "fx_hedge",
+     "direction": "negative",
+     "text": "미 단기금리가 다시 오르며[1] 환헤지 비용(스왑포인트) 부담이 커지는 방향이지만, 발표 직후 실제 스왑포인트 변동은 확인하지 못했다.",
+     "source": 1
+    }
+   ]
+  },
+  {
+   "institution": "gp",
+   "text": "정책금리 인상기에는 금리형 상품으로 자금이 쏠리기 쉽고, 대안투자 쪽은 조달비용 부담이 커지는 방향이다.",
+   "points": [
+    {
+     "topic": "flows",
+     "direction": "neutral",
+     "text": "금리 인상은 통상 금리형 상품의 상대 매력을 높이는 방향이지만, 발표 직후 실제 자금 유출입 수치는 확인하지 못했다.",
+     "source": null
+    },
+    {
+     "topic": "fees",
+     "direction": "neutral",
+     "text": "발표 당일 코스피·펀드 평가액 반응이 아직 확인되지 않아 AUM·보수 수익에 미치는 영향은 가늠하기 어렵다.",
+     "source": null
+    },
+    {
+     "topic": "products",
+     "direction": "positive",
+     "text": "정책금리가 4.00~4.25%로 오른 구간에서는[1] 금리형·단기 상품 출시 기회가 커질 수 있지만, 이번에 관련 신상품 출시 소식은 확인하지 못했다.",
+     "source": 1
+    },
+    {
+     "topic": "alternatives",
+     "direction": "negative",
+     "text": "정책금리 인상과 프라임레이트 7.25%로의 동반 상승은[3] PE 인수금융·부동산 펀드의 조달금리 부담을 키우는 방향이라 [[-엑시트 환경은 더 보수적으로 접근해야 한다]].",
+     "source": 3
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {"id": 1, "title": "Federal Reserve issues FOMC statement, December 9, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "accessed": "2026-12-10"},
+  {"id": 2, "title": "Federal Reserve Board - Implementation Note issued December 9, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm", "accessed": "2026-12-10"},
+  {"id": 3, "title": "Fed Rate Decision Raises Rates to 4% to 4.25% as Payroll Growth Stalls", "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026", "accessed": "2026-12-10"},
+  {"id": 4, "title": "Fed interest rate decision December 2026: Live updates", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html", "accessed": "2026-12-10"},
+  {"id": 5, "title": "Seoul stocks shrug off Fed hike, but won weakens sharply", "url": "https://www.koreatimes.co.kr/economy/20260917/seoul-stocks-shrug-off-fed-hike-but-won-weakens-sharply", "accessed": "2026-12-10"}
+ ]
+}
