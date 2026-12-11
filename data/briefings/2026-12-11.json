@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-11",
+ "type": "event",
+ "published_at": "2026-12-11T21:01:00+09:00",
+ "headline": "11월 CPI 예상대로 둔화…AI 우려에 증시 3%대 급락",
+ "summary": [
+  "11월 CPI는 전월비 -0.1%(전월 +0.4%), 근원 CPI는 전월비 +0.2%(전월 +0.3%)로 시장 예상에 그대로 부합했고 전년비는 각각 3.7%, 2.9%를 기록했다[1][2][3].",
+  "CPI 자체는 서프라이즈가 없었지만 전날 FOMC의 매파적 추가 인상과 엔비디아 등 AI·반도체주 급락이 겹쳐 다우존스 -3.13%, S&P500 -2.91%, 나스닥 -3.03%로 하루 만에 시가총액 약 2조 달러가 증발했다[2][4][5][6].",
+  "미 10년물 국채 금리는 4.91%로 소폭 하락했고 달러인덱스는 매체별로 보도가 엇갈려 이번 조사로는 실제 종가 방향을 확정하지 못했다[3][4]."
+ ],
+ "releases": [
+  {
+   "series": "CPIAUCSL",
+   "name": "CPI 전년비 (11월)",
+   "release_date": "2026-12-10",
+   "period": "2026-11-01",
+   "consensus": 3.7,
+   "consensus_source": 3,
+   "impact": "neutral",
+   "interpretation": "헤드라인 CPI 전년비가 예상과 같은 3.7%로 나오며, 이날 증시 급락의 원인이 CPI 자체보다 전날 FOMC와 AI주 급락에서 비롯됐음을 보여준다."
+  },
+  {
+   "series": "CPILFESL",
+   "name": "근원 CPI 전년비 (11월)",
+   "release_date": "2026-12-10",
+   "period": "2026-11-01",
+   "consensus": 2.9,
+   "consensus_source": 3,
+   "impact": "neutral",
+   "interpretation": "근원 CPI 전년비도 예상과 일치한 2.9%로 나와 근원 물가가 추가로 악화되지는 않았음을 시사한다."
+  },
+  {
+   "series": "CPI_MOM",
+   "name": "CPI 전월비 (11월)",
+   "release_date": "2026-12-10",
+   "period": "2026-11-01",
+   "consensus": -0.1,
+   "consensus_source": 3,
+   "actual": -0.1,
+   "previous": 0.4,
+   "actual_source": 1,
+   "unit": "%",
+   "impact": "neutral",
+   "interpretation": "휘발유값이 전월 대비 8.6% 급락한 일시적 요인이 헤드라인을 끌어내린 것이라 근원 물가 흐름과 분리해서 봐야 한다는 해석이 나온다."
+  },
+  {
+   "series": "CORE_CPI_MOM",
+   "name": "근원 CPI 전월비 (11월)",
+   "release_date": "2026-12-10",
+   "period": "2026-11-01",
+   "consensus": 0.2,
+   "consensus_source": 3,
+   "actual": 0.2,
+   "previous": 0.3,
+   "actual_source": 1,
+   "unit": "%",
+   "impact": "neutral",
+   "interpretation": "근원 전월비가 몇 달째 0.2~0.3%대를 유지하고 있어, 연준이 추가 인상 명분으로 삼을 만한 수준이라는 평가가 나온다."
+  }
+ ],
+ "market_impact": [
+  {
+   "asset": "us_equities",
+   "direction": "down",
+   "text": "CPI는 예상에 부합했지만 전날 매파적 FOMC와 AI 데이터센터 투자 둔화 우려가 겹쳐, 다우존스가 전장 대비 -3.13%(1,586.58포인트) 내린 49,148.59, S&P500이 -2.91% 내린 7,046.57, 나스닥이 -3.03% 내린 23,334.34로 마감했다[2][4][6]."
+  },
+  {
+   "asset": "us_rates",
+   "direction": "down",
+   "text": "미 10년물 국채 금리는 CPI가 예상치에 부합한 영향으로 4.91%까지 소폭(-0.35%) 내렸고, 30년물은 5.27~5.31% 구간에서 움직였다[4][5]."
+  },
+  {
+   "asset": "usd",
+   "direction": null,
+   "text": "달러인덱스는 매체별로 집계가 엇갈려(104.8대로 하락했다는 보도와 105.5대로 상승했다는 보도가 공존) 이번 조사로는 실제 종가 방향을 확정하지 못했다[3][4]."
+  },
+  {
+   "asset": "krw",
+   "direction": null,
+   "text": "서울환시의 실제 반응은 이번 조사로 확인하지 못했다. 다만 미 금리 인상과 뉴욕 증시 급락이 겹치는 국면에서는 통상 원화 약세 압력이 커진다."
+  }
+ ],
+ "institution_impact": [
+  {
+   "institution": "securities",
+   "text": "CPI는 예상대로 나왔지만 전일 FOMC 인상과 AI 데이터센터 투자 우려가 겹쳐 증시가 급락했고, 장기 국채 금리는 오히려 소폭 하락해 트레이딩 부문엔 엇갈린 영향을 줬다.",
+   "points": [
+    {
+     "topic": "trading",
+     "direction": "positive",
+     "text": "미 10년물이 4.91%로 전일 대비 소폭 하락해[4] 장기 국채 보유분의 평가손 부담은 전날(FOMC 직후)보다 완화되는 방향이지만, 이는 CPI 자체보다 증시 급락에 따른 안전자산 선호 성격이 크다.",
+     "source": 4
+    },
+    {
+     "topic": "brokerage",
+     "direction": "mixed",
+     "text": "증시가 하루 만에 다우 -3.13%, S&P500 -2.91%, 나스닥 -3.03% 급락하며 시가총액 약 2조 달러가 증발했다[2][6]. 거래대금이 급증했을 것으로 보이나 투자자별 매매 구체 수치는 이번 조사로 확인하지 못했다.",
+     "source": [2, 6]
+    },
+    {
+     "topic": "ib",
+     "direction": "negative",
+     "text": "엔비디아(-5%대), 어플라이드머티리얼즈(-8.9%) 등 반도체·AI 관련주가 급락했고 모닝스타 애널리스트는 'AI 신규 프로젝트 자금조달이 점점 희소해지고 비싸지고 있다'고 평가해[5], 데이터센터向 ECM·회사채 발행 환경이 단기적으로 더 보수적으로 흐를 수 있다.",
+     "source": 5
+    },
+    {
+     "topic": "wm",
+     "direction": "positive",
+     "text": "연방기금금리가 4.00~4.25%로 유지되고 초과지준이자(IORB)도 4.15%로 유지돼[8][9] 단기 확정금리 상품의 매력은 이어지는 방향이고, 증시 급락에 따른 대기자금 이동도 늘어날 수 있다.",
+     "source": [8, 9]
+    }
+   ]
+  },
+  {
+   "institution": "lp",
+   "text": "장기금리가 소폭 하락했지만 큰 변동은 아니었고, 환헤지 비용과 K-ICS 관련 새 수치는 이번 조사로 확인하지 못했다.",
+   "points": [
+    {
+     "topic": "duration_gap",
+     "direction": "mixed",
+     "text": "**듀레이션 갭이 음(−)인 보험사는** 금리 하락이 순자산에 불리하고, **갭이 양(+)인 보험사는** 반대로 유리해지는데, 이번 CPI 이후 10년물은 소폭(-0.35%) 하락에 그쳐[4] 방향성 영향은 제한적이다. 업권 전체 갭 부호를 출처로 확인하지 못해 direction은 mixed로 둔다.",
+     "source": 4
+    },
+    {
+     "topic": "kics",
+     "direction": "neutral",
+     "text": "가장 최근 확인된 수치는 6월 말 기준 K-ICS 215.2%이며, 이후 최신 수치는 이번 조사로 확인하지 못했다.",
+     "source": null
+    },
+    {
+     "topic": "allocation",
+     "direction": "neutral",
+     "text": "미 10년물이 4.91%로 FOMC 직후 수준에서 소폭 더 낮아져[4] 한미 금리차 확대 속도는 다소 완만해지는 방향이지만, 환헤지 후 해외채권 매력의 실제 변화는 이번 조사로 확정하지 못했다.",
+     "source": 4
+    },
+    {
+     "topic": "fx_hedge",
+     "direction": "mixed",
+     "text": "달러인덱스는 매체별로 상승(약 +1.0%)과 하락(약 -0.5%) 보도가 엇갈려[3][4] 환헤지 비용(스왑포인트) 변화 방향을 이번 조사로 확정하지 못했다.",
+     "source": [3, 4]
+    }
+   ]
+  },
+  {
+   "institution": "gp",
+   "text": "증시 급락으로 금리형 자금 선호가 커질 수 있고, AI·데이터센터 관련 대안투자 조달 환경에는 경계감이 커지는 방향이다.",
+   "points": [
+    {
+     "topic": "flows",
+     "direction": "neutral",
+     "text": "증시가 하루 만에 3%안팎 급락하며[2][6] 금리형 상품으로의 자금 이동 유인이 커질 수 있지만, 실제 유출입 수치는 이번 조사로 확인하지 못했다.",
+     "source": [2, 6]
+    },
+    {
+     "topic": "fees",
+     "direction": "neutral",
+     "text": "코스피·국내 펀드의 당일 반응은 이번 조사로 확인하지 못해 AUM과 보수 수익에 미치는 영향은 가늠하기 어렵다.",
+     "source": null
+    },
+    {
+     "topic": "products",
+     "direction": "positive",
+     "text": "정책금리가 4.00~4.25%로 유지되는 구간에서는[8] 금리형·단기 상품 출시 유인이 이어질 수 있지만, 이번에 관련 신상품 출시 소식은 확인하지 못했다.",
+     "source": 8
+    },
+    {
+     "topic": "alternatives",
+     "direction": "negative",
+     "text": "모닝스타 애널리스트가 AI 데이터센터 신규 프로젝트의 자금조달이 '점점 희소해지고 비싸지고 있다'고 평가해[5] [[-PE·인프라 펀드의 데이터센터 관련 엑시트 환경은 더 보수적으로 접근해야 한다]].",
+     "source": 5
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {"id": 1, "title": "Consumer Price Index Summary - November 2026", "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm", "accessed": "2026-12-11"},
+  {"id": 2, "title": "November CPI: Inflation Sticks at 3.7% as the Fed's Interest Rate Battle Gets Tougher", "url": "https://247wallst.com/investing/2026/12/10/november-cpi-inflation-sticks-at-3-7-as-the-feds-interest-rate-battle-gets-tougher/", "accessed": "2026-12-11"},
+  {"id": 3, "title": "Forex Market Today: US CPI Holds at 3.7%, Dollar Rallies as Stocks Slide", "url": "https://traderfactor.com/us-cpi-holds-dollar-rallies-as-stocks-slide/", "accessed": "2026-12-11"},
+  {"id": 4, "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 3.13%", "url": "https://investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-313-5080454", "accessed": "2026-12-11"},
+  {"id": 5, "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens", "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-dow-p-500-futures-024905787.html", "accessed": "2026-12-11"},
+  {"id": 6, "title": "Dow Closes Down 1,610 Points as Selloff Erases $2 Trillion in US Stocks", "url": "https://tilt.now/news/story/2026-12-10-dow-closes-down-1-610-points-as-selloff-erases-2-trillion-in-6505fa8kt9w82j6at6eog102q", "accessed": "2026-12-11"},
+  {"id": 7, "title": "US consumer prices rise 0.4% in October, above forecasts, as core inflation holds at 0.3%", "url": "https://stockanalysis.com/news/us-cpi-rises-october-2026/", "accessed": "2026-12-11"},
+  {"id": 8, "title": "Federal Reserve issues FOMC statement, December 9, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "accessed": "2026-12-11"},
+  {"id": 9, "title": "Federal Reserve Board - Implementation Note issued December 9, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm", "accessed": "2026-12-11"}
+ ]
+}
