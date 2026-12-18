@@ -1,0 +1,560 @@
+{
+ "date": "2026-12-19",
+ "updated_at": "2026-12-19T07:30:00+09:00",
+ "sectors": [
+  {
+   "key": "finance",
+   "name": "금융",
+   "status": "mixed",
+   "headline": "FedWatch 82%로 급등 속 코스피 주간 +0.4%, 변동성 지속",
+   "trigger": "12/15(화) 발표된 11월 PPI는 헤드라인 전년비 5.7%로 예상(5.9%)을 밑돌았지만 근원 PPI는 전년비 4.9%·전월비 +0.4%로 예상(+0.2%)을 웃돌았다. 같은 날 뉴욕 연은 윌리엄스 총재가 내년에도 추가 긴축이 필요할 수 있다고 발언하면서 CME FedWatch 기준 1월 FOMC 25bp 이상 인상 확률이 전주 약 67~70%에서 82.7%까지 급등했고, 이 영향으로 12/15 뉴욕 3대 지수가 1%대 급락하며 국내 증시도 다음날(12/16) 장중 2%대 급락 후 반등하는 변동장이 이어졌다. 그러나 12/16 트럼프 대통령이 시진핑 주석에게 '중국에 반도체를 더 수출할 의향이 있다'고 말했다는 보도와 마이크론-애플 85억달러 메모리 공급계약 발표가 겹치며 12/17(목) 필라델피아반도체지수가 5%대 급등했고, 코스피도 이날 +2.26% 급등했다. 금요일(12/18)에는 마이크론 실적 발표에서 드러난 수요 둔화 우려로 코스피가 소폭(-0.06%) 밀려, 주간 전체로는 +0.37% 마감했다.",
+   "numbers": [
+    {
+     "text": "코스피 12/14(월) 5,131(+1.32%) → 12/18(금) 5,150(-0.06%), 주간 +0.37%",
+     "source": 12
+    },
+    {
+     "text": "코스피 일중 변동: 12/15(화) -2.36%(5,010) → 12/16(수) +0.59%(5,039) → 12/17(목) +2.26%(5,153)",
+     "source": 13
+    },
+    {
+     "text": "CME FedWatch 1월 25bp 이상 인상 확률 12/18 기준 약 82~83%(전주 70%에서 상승)",
+     "source": 5
+    },
+    {
+     "text": "코스피 외국인 순매도 주간 합산 약 5조9,582억원(월~금 닷새 연속, 수요일 기준 9거래일째)",
+     "source": 14
+    },
+    {
+     "text": "美 11월 근원 PPI 전월비 +0.4%(예상 +0.2%), 전년비 4.9%",
+     "source": 2
+    }
+   ],
+   "chain": "11월 근원 PPI 서프라이즈(12/15) + 윌리엄스 매파 발언 → **FedWatch 1월 인상 확률이 70%에서 82.7%로 급등** → 12/15 뉴욕증시·코스피 동반 급락 / 트럼프-시진핑 반도체 수출 발언(12/16) + 마이크론-애플 85억달러 계약 → 필라델피아반도체지수 12/17 5%대 급등 → 코스피 +2.26% 반등, 주간 전체로는 +0.37% 마감",
+   "korea": "이번 주 코스피는 화요일 매파적 물가·연준 발언에 급락했다가 목요일 반도체 훈풍에 급반등하는 등, 하루 변동폭이 2~3%대에 달하는 변동장이 이어졌다. 주간 등락률만 보면 +0.37%로 비교적 잔잔해 보이지만 실제로는 월~금 닷새 모두 방향이 엇갈렸고, 외국인은 닷새 내내 순매도를 이어가 주간 합산 약 6조원에 가까운 자금이 빠져나갔다. 금요일 코스피가 소폭 밀린 것은 마이크론 실적에서 드러난 메모리 수요 둔화 우려 때문으로, 반도체 비중이 큰 코스피 특성상 **미국 반도체 업황 뉴스 하나하나에 일희일비하는 구조**가 이번 주에도 재확인됐다. 다음 FOMC(1/27)를 앞두고 FedWatch 인상 확률이 82%까지 오른 만큼, 1월 추가 인상이 현실화되면 외국인 자금 이탈 압력은 더 커질 수 있다.",
+   "watch_next": [
+    "1/27 FOMC 결과 및 FedWatch 확률 추가 변화",
+    "12/23 11월 PCE·근원 PCE 및 3분기 GDP 확정치"
+   ],
+   "interview": "근원 PPI 서프라이즈로 FedWatch 인상 확률이 급등했던 화요일과, 트럼프의 반도체 수출 발언 하나로 분위기가 반전된 목요일을 비교하며, 매크로 지표와 정책 발언 중 어느 쪽이 이번 주 증시 방향을 더 크게 흔들었는지 설명해보라는 질문으로 나올 수 있다.",
+   "days": 45
+  },
+  {
+   "key": "energy",
+   "name": "에너지",
+   "status": "positive",
+   "headline": "Iran 리스크 완화 되돌림 끝나고 WTI·브렌트 주간 5~7%대 반등",
+   "trigger": "WTI는 지난주 금요일(12/11) 이란-이스라엘 전쟁을 멈추자는 美 하원 결의안(213-208 가결)과 네타냐후 총리 축출 보도가 겹치며 장중 배럴당 70달러대 후반까지 밀렸으나, 이번 주(12/14~18)는 그 급락분을 되돌리며 반등했다. 12/16(수) 발표된 EIA 주간 재고는 전주 대비 약 211만~237만배럴 감소해 시장 예상(약 217만배럴 증가)과 반대 방향인 깜짝 감소를 기록, 4주 연속 이어지던 재고 증가 흐름이 끊겼다. 여기에 12/17~18일 뉴욕증시가 반도체·AI 랠리로 급등하며 위험선호 심리가 커진 점도 유가에 우호적으로 작용했다. 다만 호르무즈 해협에서는 이란의 선박 공격이 연중 130척을 넘어선 것으로 집계돼, 공급 차질 우려 자체가 해소된 것은 아니다.",
+   "numbers": [
+    {
+     "text": "WTI 12/18 $81.60(+0.11%), 주간 약 +6%(주 초 4개월 만의 최저치 $76대에서 반등)",
+     "source": 24
+    },
+    {
+     "text": "브렌트유 12/18 $90.48(+0.91%), 주간 약 +5%",
+     "source": 25
+    },
+    {
+     "text": "EIA 주간 원유재고 12/11 종료주 약 -211만~237만배럴 감소(예상 +217만배럴, 4주 연속 증가세 종료)",
+     "source": 26
+    },
+    {
+     "text": "美 하원 이란전쟁 중단 결의안 213-208 가결(12/11), 이란의 호르무즈 해협 선박 공격 연중 130척 초과",
+     "source": 23
+    }
+   ],
+   "chain": "美 하원 이란전쟁 중단 결의안·네타냐후 축출 보도(12/11) → 지정학 리스크 완화 인식으로 WTI 4개월 만의 최저치(주 초) / EIA 재고 깜짝 감소(12/16)로 4주 연속 재고 증가세 종료 + 뉴욕증시 반도체 랠리發 위험선호 확대(12/17~18) → **WTI·브렌트 모두 주간 5~7%대 반등**",
+   "korea": "국제유가가 주 초 4개월 만의 최저치까지 밀렸다가 주 후반 반등한 것은, 지정학 리스크 완화와 공급 과잉 우려가 동시에 가격에 반영되는 과정에서 나타난 변동성으로 볼 수 있다. 국내 정유사 입장에서는 주 초의 저유가 구간이 원재료비 부담을 일시적으로 낮춰줬지만, 주 후반 반등이 이어지며 그 효과는 오래가지 못했다. 호르무즈 해협에서 이란의 선박 공격이 연중 130척을 넘어섰다는 점은, 하원 결의안 통과에도 불구하고 실제 공급망 리스크는 해소되지 않았음을 보여준다. 국내 조선·해운업계 입장에서는 호르무즈 리스크가 이어지는 한 전쟁보험료 부담과 우회 항로 비용이 계속 변수로 남는다.",
+   "watch_next": [
+    "다음 EIA 주간 재고 발표(12월 넷째 주)",
+    "美 하원 이란전쟁 결의안의 실제 구속력 여부 및 호르무즈 해협 추가 공격 발생 여부"
+   ],
+   "interview": "주 초 지정학 리스크 완화로 유가가 4개월 만의 최저치까지 밀렸다가 주 후반 재고 감소·위험선호 확대로 반등한 이번 흐름을, 공급·수요·위험심리 세 요인이 한 주 안에서 엇갈린 사례로 설명해보라는 질문으로 나올 수 있다.",
+   "days": 47
+  },
+  {
+   "key": "bio",
+   "name": "바이오",
+   "status": "neutral",
+   "headline": "셀트리온 CT-P77 비임상 결과 공개, 한미-제넨텍 계약 종료(12/27) 임박",
+   "trigger": "12/16(수) 셀트리온은 美 샌디에이고에서 열린 항체공학·치료법(AET) 학회에서 자가면역질환 신약 후보 CT-P77(美 카이진과 공동개발, 중증근무력증 표적 피하주사형 FcRn 억제제)의 비임상 결과를 처음 공개했다. 영장류 시험에서 혈중 IgG 농도 감소가 확인됐고, 모델링상 기존 상용 FcRn 억제제 니포칼리맙과 유사한 수준의 효과를 예측했다고 회사는 밝혔다. 이로써 셀트리온의 자가면역질환 파이프라인은 10월 라이선스 인한 KG013(항-APRIL 항체)을 포함해 총 3종으로 늘었다. 한편 12/15(화) 코스피가 AI 투자 불확실성으로 2.36% 급락한 날 삼성바이오로직스도 6%대 넘게 밀렸고, 9월 말 공시된 한미약품-제넨텍의 벨바라페닙 기술이전 계약 해지는 통보일로부터 90일 뒤인 12/27 최종 효력이 발생해 열흘 앞으로 다가왔다.",
+   "numbers": [
+    {
+     "text": "셀트리온 CT-P77(중증근무력증 표적) 비임상 결과 美 AET 학회 첫 공개(12/16), 영장류 시험서 혈중 IgG 농도 감소 확인",
+     "source": 33
+    },
+    {
+     "text": "셀트리온 자가면역질환 파이프라인 10월 KG013 라이선스 인 이후 총 3종으로 확대",
+     "source": 33
+    },
+    {
+     "text": "삼성바이오로직스 12/15(화) -6%대 하락(AI 투자 불확실성에 따른 위험회피 심리 확산 속)",
+     "source": 48
+    },
+    {
+     "text": "한미약품-제넨텍 벨바라페닙 계약 최종 종료일 12/27(10일 앞), 미수령 마일스톤 8억3,000만달러 권리 소멸 예정",
+     "source": 34
+    },
+    {
+     "text": "원/달러 12/14(월) 1,322.3원 → 12/17(목) 1,344.8원(주간 +22.5원, +1.70%)",
+     "source": 17
+    }
+   ],
+   "chain": "셀트리온 CT-P77 비임상 결과 공개(12/16) → 자가면역질환 파이프라인 3종으로 확대, **중장기 모멘텀**은 유효하나 임상 진입까지는 추가 시간 필요 / 원/달러가 이번 주 1,322원대에서 1,345원대로 약세 전환 → 3분기 환손실을 봤던 수출형 바이오기업의 4분기 환손익 부담은 다시 커지는 방향",
+   "korea": "셀트리온의 CT-P77 비임상 결과 공개는 아직 임상 진입 전 단계지만, 올해 10월 KG013 라이선스 인에 이어 자가면역질환 파이프라인을 꾸준히 확장하고 있다는 신호로 볼 수 있다. 다만 비임상 데이터는 회사 측이 직접 공개한 자체 분석으로, 독립적인 임상 검증을 거쳐야 한다는 점은 유의할 부분이다. 삼성바이오로직스가 화요일 코스피 급락 속에 6%대 넘게 밀린 것은 개별 호재·악재보다 그날의 AI發 위험회피 심리가 더 크게 작용한 결과로 보인다. 한미약품-제넨텍 계약 종료일(12/27)이 열흘 앞으로 다가오면서, 미수령 마일스톤 8억3,000만달러 권리 소멸이 임박한 리스크로 재부각될 시점이고, 원/달러가 다시 1,340원대로 올라선 것은 수출 비중이 큰 바이오기업들의 4분기 환손익에는 부정적으로 작용할 수 있다.",
+   "watch_next": [
+    "12/27 한미약품-제넨텍 벨바라페닙 계약 최종 종료",
+    "셀트리온 CT-P77의 임상 1상 진입 시점 및 설계 발표 여부"
+   ],
+   "interview": "셀트리온이 비임상 단계 결과를 미국 학회에서 먼저 공개한 이번 사례를 두고, 기술수출이나 임상 성과가 아직 없는 단계에서 회사가 데이터를 공개하는 이유와 투자자가 이런 자체 공개 데이터를 어떻게 걸러서 봐야 하는지 설명해보라는 질문으로 나올 수 있다."
+  },
+  {
+   "key": "semiconductor",
+   "name": "반도체",
+   "status": "positive",
+   "headline": "트럼프 '中 반도체 수출' 발언+마이크론-애플 85억달러 계약에 필라델피아지수 5%대 급등",
+   "trigger": "12/15(화) 삼성전자는 2%대, SK하이닉스는 3%대 하락하며 코스피(-2.36%) 급락을 이끌었는데, AI 투자 불확실성과 매파적 FedWatch 재평가가 겹친 결과였다. 12/16(수, 현지시간) 애플과 마이크론은 85억달러 규모의 메모리 공급 계약을 확대한다고 발표했다. 애플의 자체 5G 모뎀에 들어갈 메모리를 마이크론의 美 버지니아 공장에서 공급받는 내용으로, 생산은 2028년부터 2030년 이후까지 이어질 예정이다. 공교롭게 비슷한 시기 중국 관영매체는 트럼프 대통령이 시진핑 주석과의 만찬(12/15)에서 '미국이 중국에 반도체를 더 수출할 의향이 있다'고 말했다고 보도했는데, 이는 12/14 베트남 무역협정 서명 후 트럼프가 '중국이 미국 칩에 의존하는 것도 나쁘지 않다'고 한 발언의 연장선이다. 이 두 소식이 겹치며 12/17(목) 필라델피아반도체지수가 5%대 급등했고, 같은 날 코스피에서는 삼성전자·SK하이닉스가 각각 기관 순매수 상위 1위(+3,314억원)·2위(+2,485억원)에 오르며 지수 상승을 견인했다. 다만 12/18(금) 마이크론이 발표한 실적에서 전분기 대비 매출 증가세 둔화와 단기 수요 약화 시사가 나오며 반도체주 열기는 하루 만에 다소 꺾였다.",
+   "numbers": [
+    {
+     "text": "12/15(화) 삼성전자 2%대·SK하이닉스 3%대 하락, 코스피 -2.36%(AI 투자 불확실성·매파적 FedWatch 재부각)",
+     "source": 48
+    },
+    {
+     "text": "애플-마이크론 메모리 공급계약 확대, 약 85억달러 규모(12/16 발표, 생산은 2028년부터)",
+     "source": 30
+    },
+    {
+     "text": "필라델피아반도체지수 12/17 5%대 급등",
+     "source": 15
+    },
+    {
+     "text": "12/17 코스피 기관 순매수: 삼성전자 +3,314억원(1위), SK하이닉스 +2,485억원(2위); 외국인 SK하이닉스 +454억원(1위)",
+     "source": 15
+    },
+    {
+     "text": "中 관영매체(12/16), 트럼프가 시진핑과의 만찬(12/15)에서 '미국이 중국에 반도체를 더 수출할 의향' 언급했다고 보도",
+     "source": 32
+    }
+   ],
+   "chain": "근원 PPI 서프라이즈·매파 FedWatch 재평가(12/15) → 삼성전자·SK하이닉스 동반 2~3%대 급락 / 애플-마이크론 85억달러 메모리 계약 확대(12/16) + 트럼프-시진핑 만찬 반도체 수출 발언(12/15, 12/16 보도) → **美 AI·반도체 투자심리 급반전** → 필라델피아반도체지수 12/17 5%대 급등, 코스피·국내 반도체 양대주 동반 강세 / 12/18 마이크론 실적에서 수요 둔화 신호 → 반도체주 열기 하루 만에 진정",
+   "korea": "삼성전자·SK하이닉스는 이번 주에도 **미국발 반도체 정책·계약 뉴스**에 직접적으로 연동되는 모습을 다시 보여줬다. 화요일에는 매파적 FedWatch 재평가에 2~3%대 급락했다가, 트럼프의 중국 반도체 수출 완화 시사가 나온 목요일에는 기관 순매수 1·2위에 오르며 급반등했다. 이 발언은 에비디아 등 미국 업체의 중국向 매출 회복 기대를 키우는 동시에, HBM 공급으로 엔비디아 밸류체인과 직결된 두 한국 회사에도 간접적인 수혜 기대로 작용했다. 다만 구체적인 칩 종류나 규제 변경 내용이 담기지 않은 원론적 수준이어서, 실제 수출통제 완화로 이어질지는 불확실하다. 마이크론의 실적에서 드러난 단기 수요 둔화 신호는, 메모리 슈퍼사이클에 대한 기대와 실제 수요 사이의 간극이 아직 남아 있음을 보여주는 대목이다.",
+   "watch_next": [
+    "마이크론 발 메모리 수요 둔화 신호가 삼성전자·SK하이닉스 4분기 실적 전망에 미치는 영향",
+    "트럼프 행정부의 실제 대중 반도체 수출 규정 변경 여부"
+   ],
+   "interview": "트럼프의 원론적인 '중국 반도체 수출 완화' 발언 하나로 필라델피아반도체지수가 5%대 급등한 이번 사례를, 구체적 정책 변경이 없는 상태에서도 시장이 정책 기대만으로 크게 반응하는 이유와 함께 설명해보라는 질문으로 나올 수 있다.",
+   "tickers": [
+    {
+     "symbol": "005930.KS"
+    },
+    {
+     "symbol": "000660.KS"
+    }
+   ],
+   "days": 47
+  },
+  {
+   "key": "ai",
+   "name": "AI",
+   "status": "positive",
+   "headline": "Anthropic Claude 파트너 프로그램 한국 진출, 1차 락업 매도 없이 소화",
+   "trigger": "12/15(화) Anthropic·OpenAI·Meta는 공동으로 러시아 모스크바 소재 업체 Skala Technologies가 Claude·Codex 등을 활용해 외국인을 상대로 가짜 구인 광고로 러시아-우크라이나 전쟁 인력을 모집한 정황을 적발, 관련 계정을 차단했다고 밝혔다. Anthropic은 이 작전(GTG-23003)을 최소 52명 규모 조직으로 파악했으며, 자사가 Skala를 직접 지시하거나 자금을 지원한 증거는 없다고 설명했다. 같은 주 Anthropic은 Claude Partner Network의 리셀러 프로그램을 일본·한국에 처음 도입한다고 발표(12/14, 미국시간)했는데, 한국에서는 삼성SDS·LG CNS·메가존클라우드·SK AX 4곳이 공식 리셀러로 선정됐다. 한편 12/15 1차 보호예수 해제(최대 3억300만주, 발행주식의 약 2.2%)에도 Anthropic(ANT) 주가는 매도 폭탄 없이 소화되며 4.9% 올라 129.22달러로 마감했고, 12/21에는 나스닥100 패스트엔트리 편입이 예정돼 있다.",
+   "numbers": [
+    {
+     "text": "Anthropic·OpenAI·Meta, 러시아 Skala Technologies 연계 채용사기 계정 공동 차단 발표(12/15)",
+     "source": 35
+    },
+    {
+     "text": "Anthropic 1차 보호예수 해제(12/15, 최대 3억300만주, 발행주식 약 2.2%) 이후 주가 +4.9% $129.22 마감, 매도 폭탄 없이 소화",
+     "source": 36
+    },
+    {
+     "text": "Anthropic(ANT) 나스닥100 패스트엔트리 편입 12/21 예정, JP모간 추산 인덱스펀드 매수 수요 약 127억달러",
+     "source": 37
+    },
+    {
+     "text": "Claude Partner Network 리셀러 프로그램 한국·일본 첫 도입(12/14), 한국 측 리셀러는 삼성SDS·LG CNS·메가존클라우드·SK AX 4곳",
+     "source": 38
+    }
+   ],
+   "chain": "Anthropic·OpenAI·Meta 공동 보안 조치(Skala 채용사기 적발, 12/15) → AI 거버넌스·안전 행보로 일단락 / Anthropic 1차 락업 해제가 매도 폭탄 없이 소화(12/15) → **나스닥100 편입(12/21)을 앞둔 수급 안정** 신호 / Claude Partner Network 한국 리셀러 지정(12/14) → 국내 SI 업계의 AI 영업 채널 확대",
+   "korea": "이번 주 가장 눈에 띄는 대목은 Anthropic이 Claude Partner Network 리셀러 프로그램을 한국에 처음 도입하면서 삼성SDS·LG CNS·메가존클라우드·SK AX를 공식 파트너로 지정한 점이다. 이는 국내 대형 SI·클라우드 기업들이 Claude 기반 기업용 AI 영업을 직접 할 수 있게 됐다는 뜻으로, 국내 엔터프라이즈 AI 도입 속도에 영향을 줄 수 있는 변화다. 1차 보호예수 해제가 매도 폭탄 없이 소화된 것은 12/21 나스닥100 편입을 앞두고 수급 우려를 상당 부분 덜어낸 신호로 해석되며, 반도체 섹터에서 다룬 삼성전자·SK하이닉스의 HBM 공급 밸류체인과 함께 미국 AI 빅테크·반도체 업황이 국내 산업 전반에 미치는 영향력이 이번 주에도 재확인됐다. Skala 채용사기 적발 건은 AI 모델의 오남용 가능성과 이를 막기 위한 빅테크 간 협력 사례로, 국내에서도 AI 안전·거버넌스 논의에 참고가 될 사안이다.",
+   "watch_next": [
+    "12/21 Anthropic 나스닥100 편입 당일 수급 변화",
+    "1/5·1/19·2/2 예정된 Anthropic 추가 보호예수 해제 일정"
+   ],
+   "interview": "Anthropic이 1차 보호예수 해제를 매도 폭탄 없이 소화한 배경을, 나스닥100 편입을 앞둔 인덱스펀드 수요와 연결지어 설명해보라는 질문으로 나올 수 있다.",
+   "watch": [
+    {
+     "company": "OpenAI",
+     "text": "12/15 Anthropic·Meta와 공동으로 러시아 Skala Technologies 연계 채용사기 계정을 차단했다고 밝혔다. 이번 주 그 외 제품·자금조달 관련 새 소식은 확인하지 못했다.",
+     "source": 35
+    },
+    {
+     "company": "Anthropic",
+     "text": "12/14 Claude Partner Network 리셀러 프로그램을 일본·한국에 처음 도입(한국은 삼성SDS·LG CNS·메가존클라우드·SK AX)했고, 12/15 Skala 공동 차단 발표에 이어 같은 날 1차 보호예수 해제를 매도 폭탄 없이 소화하며 주가가 4.9% 올랐다. 12/21 나스닥100 편입을 앞두고 있다.",
+     "source": 38
+    }
+   ],
+   "days": 45
+  },
+  {
+   "key": "robotics",
+   "name": "로봇",
+   "status": "mixed",
+   "headline": "레인보우로보틱스, 화요일 7%대 급등 후 금요일 상승분 반납",
+   "trigger": "레인보우로보틱스는 12/15(화) 코스피가 AI 투자 불확실성으로 2.36% 급락한 와중에도 로봇 테마 수급에 힘입어 +7%대 올라 역행하는 모습을 보였다. 그러나 주 후반 들어 이 상승분을 상당 부분 반납해, 12/18(금)에는 전일(55만2,000원) 대비 -4.53% 내린 52만7,000원으로 마감했다. 두산로보틱스도 같은 날 5만6,100원으로 소폭(-0.53%) 밀렸다. 지난달 말 CES 2027(2027년 1월, 라스베이거스) 삼성전자 휴머노이드 공개 확정과 3분기 실적 발표 이후, 이번 주 자체에는 두 회사의 신규 계약이나 공시 소식은 확인되지 않았다.",
+   "numbers": [
+    {
+     "text": "레인보우로보틱스 12/15(화) +7%대 상승(코스피 -2.36% 하락에도 역행)",
+     "source": 48
+    },
+    {
+     "text": "레인보우로보틱스 12/18 종가 52만7,000원(-4.53%, 전일 55만2,000원)",
+     "source": 39
+    },
+    {
+     "text": "두산로보틱스 12/18 종가 5만6,100원(-0.53%)",
+     "source": 40
+    },
+    {
+     "text": "코스닥지수 12/14(월) 734 → 12/18(금) 746, 주간 +1.63%",
+     "source": 12
+    },
+    {
+     "text": "삼성전자, CES 2027(2027년 1월)에서 폴더블폰 기술 활용 로봇 손 최초 공개 예정(11/30 보도)",
+     "source": 41
+    }
+   ],
+   "chain": "지난달 CES 2027 삼성전자 휴머노이드 공개 확정에 따른 테마 기대감 → 12/15 코스피 급락 속에서도 레인보우로보틱스만 +7%대 역행 상승 → **주 후반 들어 상승분 반납**, 12/18 -4.53%로 마감 → 신규 모멘텀 부재 속 단기 수급성 변동으로 해석",
+   "korea": "레인보우로보틱스가 코스피 전체가 급락한 화요일에 오히려 7%대 올랐다가 주 후반 그 상승분을 반납한 것은, 이 종목의 주가 흐름이 펀더멘털보다 로봇 테마에 대한 단기 수급과 투기적 매매에 더 크게 좌우되고 있음을 보여준다. 코스닥지수가 이번 주 반도체·AI 훈풍에 힘입어 주간 +1.63% 오른 것과 비교하면, 로봇 대형주의 상대적 약세가 더 두드러진다. CES 2027에서 삼성전자가 실제로 공개할 휴머노이드의 완성도와 상용화 시점에 따라, 레인보우로보틱스가 다시 테마를 주도할 수 있을지가 갈릴 전망이다. 두산로보틱스는 상대적으로 변동폭이 작아, 두 회사 간 주가 민감도 차이도 눈에 띈다.",
+   "watch_next": [
+    "2027년 1월 CES 2027에서 삼성전자 휴머노이드 공개 세부 내용",
+    "레인보우로보틱스·두산로보틱스의 신규 수주·공시 여부"
+   ],
+   "interview": "코스피가 급락한 날 레인보우로보틱스만 7%대 급등했다가 주 후반 상승분을 반납한 이번 변동성을, 로봇 테마주의 수급 민감도와 펀더멘털 모멘텀 부재가 겹친 사례로 설명해보라는 질문으로 나올 수 있다."
+  },
+  {
+   "key": "realestate",
+   "name": "부동산",
+   "status": "negative",
+   "headline": "서울 아파트값 2주 연속 하락, 강남3구 낙폭 확대 지속",
+   "trigger": "한국부동산원 발표에 따르면 12/7 종료주 기준 서울 아파트 매매가격은 전주 대비 -0.05% 내려, 2주 연속 하락을 기록했다. 직전 주(11/30 종료주)의 -0.01%보다 낙폭이 확대된 것으로, 94주 만에 상승세가 꺾인 이후 하락 전환이 이어지는 모습이다. 강남3구·한강벨트 중심의 약세가 두드러졌고, 같은 기간 강남4구(강남·서초·송파·강동)의 올해 누적 상승률은 0.46%까지 주저앉아 연초 상승분을 거의 반납할 위기에 놓였다. 반면 노원·금천 등 상대적으로 가격 부담이 낮은 지역과 강북 14개 자치구는 이번에도 상승세(+0.07%)를 유지해, 지역별 양극화가 계속되고 있다. 이번 주(12/14 종료주, 통상 12/18 발표) 수치는 이번 조사 시점까지 확인되지 않았다.",
+   "numbers": [
+    {
+     "text": "서울 아파트 매매가격 12/7 종료주 -0.05%(2주 연속 하락, 직전 주 -0.01%보다 낙폭 확대)",
+     "source": 42
+    },
+    {
+     "text": "강남4구(강남·서초·송파·강동) 올해 누적 상승률 0.46%까지 하락, 동남권 아파트 매매가격 전주비 -0.35%",
+     "source": 42
+    },
+    {
+     "text": "강북 14개 자치구 아파트 매매가격 전주비 +0.07%, 상승세 유지",
+     "source": 44
+    },
+    {
+     "text": "美 10년물 국채금리 12/14 4.86% → 12/17 4.99%로 주중 상승",
+     "source": 11
+    }
+   ],
+   "chain": "94주 만의 상승세 종료(11월 말) → 2주 연속 하락 지속(12/7 종료주 -0.05%) → **강남3구·한강벨트 중심 낙폭 확대**, 강남4구 연초 누적 상승분 0.46%까지 축소 / 노원·금천 등 외곽·강북은 상승세 유지 → 지역별 양극화 심화",
+   "korea": "서울 아파트값이 2주 연속 하락세를 이어간 것은, 94주 만의 상승세 종료가 일시적 조정이 아니라 추세적 흐름일 가능성을 뒷받침하는 신호다. 특히 강남4구의 올해 누적 상승률이 0.46%까지 줄어든 것은, 연초 이후 쌓아온 상승분을 연말에 거의 반납하는 모양새라는 점에서 상징적이다. 반면 노원·금천 등 상대적으로 가격 부담이 낮은 지역은 이번에도 상승세를 유지해, 고가·재건축 단지와 중저가 단지 사이의 온도차가 더 벌어지고 있다. 美 10년물 국채금리가 이번 주 다시 올라선 것은 국내 주택담보대출 금리에 직접적인 영향을 주지는 않지만, 한미 금리差 확대를 통해 국내 보험사·연기금의 자산배분 결정에 간접적으로 연결되는 변수다.",
+   "watch_next": [
+    "한국부동산원 12/14 종료주 서울 아파트 매매가격 동향(3주 연속 하락 여부)",
+    "강남4구 연간 누적 상승률이 마이너스로 전환될지 여부"
+   ],
+   "interview": "서울 아파트값이 94주 만에 상승세를 멈춘 뒤 2주 연속 하락하며 강남4구의 연초 누적 상승분이 0.46%까지 줄어든 이번 흐름을, 고가 단지 중심의 조정과 중저가 단지의 상승세가 공존하는 양극화 국면으로 설명해보라는 질문으로 나올 수 있다."
+  }
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "title": "November 2026 PPI eases to 5.7% y/y (StockAnalysis)",
+   "url": "https://stockanalysis.com/news/ppi-inflation-november-2026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 2,
+   "title": "US November PPI 5.7% vs 5.9% expected (investinglive)",
+   "url": "https://investinglive.com/news/us-november-ppi-vs-5-9-expected/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 3,
+   "title": "US retail sales unchanged in November (StockAnalysis)",
+   "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 4,
+   "title": "Initial Jobless Claims economic calendar (Finviz, IJCUSA)",
+   "url": "https://finviz.com/calendar/economic/detail/IJCUSA",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 5,
+   "title": "Fed decision odds snapshot (defirate.com, Jan 27 2027 meeting, as of 2026-12-18)",
+   "url": "https://defirate.com/odds/fed-decision/snapshot/latest/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 6,
+   "title": "Oracle jumps but US stocks close down as energy, PPI, Williams weigh (newstribune, 2026-12-16)",
+   "url": "https://www.newstribune.com/news/2026/dec/16/oracle-jumps-but-us-stocks-close-down-as-energy/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 7,
+   "title": "How major US stock indexes fared Monday 12/14/2026 (La Nacion)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 8,
+   "title": "How major US stock indexes fared Wednesday 12/16/2026 (La Nacion)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 9,
+   "title": "How major US stock indexes fared Thursday 12/17/2026 (La Nacion)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 10,
+   "title": "How major US stock indexes fared Friday 12/18/2026 (La Nacion)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 11,
+   "title": "10-Year Treasury Constant Maturity Rate (FRED, DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 12,
+   "title": "KB Think today-pick 마감시황 (2026-12-14)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261214-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 13,
+   "title": "KB Think today-pick 마감시황 (2026-12-15)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261215-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 14,
+   "title": "KB Think today-pick 마감시황 (2026-12-16)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261216-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 15,
+   "title": "KB Think today-pick 마감시황 (2026-12-17)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261217-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 16,
+   "title": "KB Think today-pick 마감시황 (2026-12-18)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261218-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 17,
+   "title": "[환율 전망] KB Think FX daily, 12/14 종가 보도 (2026-12-15)",
+   "url": "https://kbthink.com/investment/fx/daily/261215.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 18,
+   "title": "[환율 전망] KB Think FX daily, 12/15 종가 보도 (2026-12-16)",
+   "url": "https://kbthink.com/investment/fx/daily/261216.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 19,
+   "title": "[환율 전망] KB Think FX daily, 12/16 종가 보도 (2026-12-17)",
+   "url": "https://kbthink.com/investment/fx/daily/261217.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 20,
+   "title": "[환율 전망] KB Think FX daily, 12/17 종가 보도 (2026-12-18)",
+   "url": "https://kbthink.com/investment/fx/daily/261218.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 21,
+   "title": "[환율 전망] KB Think FX daily, 12/11 종가 보도 (2026-12-14)",
+   "url": "https://kbthink.com/investment/fx/daily/261214.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 22,
+   "title": "US dollar rally takes a breather after hitting 21-month high (fxstreet, 2026-12-11)",
+   "url": "https://www.fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 23,
+   "title": "Oil Prices Plummet on Netanyahu's Ousting and a House Resolution to Halt the Iran War (IBTimes, 2026-12-11)",
+   "url": "https://www.ibtimes.com/oil-prices-fall-iran-war-strait-hormuz-risks-3810773",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 24,
+   "title": "WTI Crude Oil (Trading Economics commodity page)",
+   "url": "https://tradingeconomics.com/commodity/crude-oil",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 25,
+   "title": "Brent Crude Oil (Trading Economics commodity page)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 26,
+   "title": "US crude inventories draw, EIA weekly report (Unusual Whales, 2026-12-16)",
+   "url": "https://unusualwhales.com/news/us-crude-inventories-draw-eia-weekly-report-2026-12-16",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 27,
+   "title": "보험사 가용자본 27조 감소…지급여력비율 214.9% (뉴스투데이, 2026-12-10)",
+   "url": "https://www.news2day.co.kr/article/20261210500190",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 28,
+   "title": "국민연금 뉴프레임워크, 전략적 환헤지 비율 15%로 상향 (경향신문, 2026-04-14)",
+   "url": "https://www.khan.co.kr/article/202604142034001/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 29,
+   "title": "국민연금-한국은행 외환스와프 2026년 말까지 연장, 650억달러 (fnnews, 2025-12-15)",
+   "url": "https://www.fnnews.com/news/202512151831035437",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 30,
+   "title": "Micron and Apple expand partnership with American-made memory (Apple Newsroom, 2026-12-16)",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 31,
+   "title": "Trump Says China Should Rely on US AI Chips (IBTimes UK, 2026-12-15)",
+   "url": "https://www.ibtimes.co.uk/trump-china-us-ai-chips-export-controls-senators-nvidia-1838892",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 32,
+   "title": "China's Xi Jinping says Trump told him the US could export more computing chips to China (KTAR, 2026-12-16)",
+   "url": "https://ktar.com/national-news/chinas-xi-jinping-says-donald-trump-told-him-the-us-could-export-more-computing-chips-to-china",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 33,
+   "title": "셀트리온, 美 AET학회서 신약 비임상 결과 공개…CT-P77 효능 확인 (머니투데이, 2026-12-16)",
+   "url": "https://www.mt.co.kr/article/2026121608475259990",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 34,
+   "title": "한미약품, 제넨텍서 '벨바라페닙' 권리 반환…계약금은 유지 (머니투데이, 2026-09-29)",
+   "url": "https://news.mtn.co.kr/news-detail/2026092918181984047",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 35,
+   "title": "Tech firms say they busted recruitment campaign for Russia's war in Ukraine (Al Jazeera, 2026-12-16)",
+   "url": "https://www.aljazeera.com/news/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 36,
+   "title": "Anthropic Rises 5.5% as 303M Shares Unlock on Lockup Day (fourweekmba, 2026-12-15)",
+   "url": "https://fourweekmba.com/ai-anthropic-rises-5-5-as-303m-shares-unlock-on-lockup-day/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 37,
+   "title": "Anthropic (ANT) stock: can Nasdaq-100 demand absorb a $37 billion unlock (coincentral, 2026-12)",
+   "url": "https://coincentral.com/anthropic-ant-stock-can-nasdaq-100-demand-absorb-a-37-billion-unlock/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 38,
+   "title": "Claude Partner Network 리셀러 프로그램 소개 (Anthropic/Claude, 2026-12-14)",
+   "url": "https://claude.com/ko/resources/articles/introducing-reseller-program",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 39,
+   "title": "레인보우로보틱스 (277810) 시세 (Investing.com)",
+   "url": "https://kr.investing.com/equities/rainbow-robotics",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 40,
+   "title": "두산로보틱스 (454910) 시세 (Investing.com)",
+   "url": "https://kr.investing.com/equities/doosan-robotics",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 41,
+   "title": "삼성전자, CES 2027서 첫 공개…폴더블폰 기술로 로봇 손 구현 (CEO스코어데일리, 2026-11-30)",
+   "url": "https://ceoscoredaily.com/page/view/2026113017124050322",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 42,
+   "title": "서울 아파트 매매가격 0.05%↓…낙폭 키우며 2주째 하락 (비즈워치, 2026-12-11)",
+   "url": "https://news.bizwatch.co.kr/article/real_estate/2026/12/11/0026",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 43,
+   "title": "강남發 집값 하락…일시적 조정인가, 대세 하락인가 (뉴시스, 2026-12-04)",
+   "url": "https://newsis.com/view/NISX20261204_0003895717",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 44,
+   "title": "부동산원 주간 동향…강남3구·한강벨트 약세에 중하위권 상승세도 둔화 (한국경제TV, 2026-12)",
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452308",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 45,
+   "title": "삼성바이오로직스, 4343억원 규모 위탁생산 수주 (데일리메디/딜사이트, 2026-11)",
+   "url": "https://dealsite.co.kr/articles/172469",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 46,
+   "title": "VIX (CBOE Volatility Index) (FRED, VIXCLS)",
+   "url": "https://fred.stlouisfed.org/series/VIXCLS",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 47,
+   "title": "Federal Funds Target Range - Upper Limit (FRED, DFEDTARU)",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 48,
+   "title": "코스피, AI 투자 불확실성에 2%대 하락… 반도체주 약세 [MTN 마감시황] (머니투데이방송, 2026-12-15)",
+   "url": "https://news.mtn.co.kr/article/2026121516010691197",
+   "accessed": "2026-12-19"
+  }
+ ]
+}

@@ -1,0 +1,625 @@
+{
+ "date": "2026-12-19",
+ "type": "weekly",
+ "period": {
+  "from": "2026-12-14",
+  "to": "2026-12-18"
+ },
+ "published_at": "2026-12-19T07:30:00+09:00",
+ "headline": "美 반도체 랠리·FedWatch 82%로 급등, 코스피 주간 +0.4%·원화 약세",
+ "summary": [
+  "11월 PPI는 헤드라인 전년비 5.7%로 예상(5.9%)을 밑돌았지만 근원 PPI는 전년비 4.9%·전월비 0.4%로 예상(0.2%)을 웃돌았고, 같은 날(12/15) 뉴욕 연은 윌리엄스 총재의 매파적 발언이 겹치며 CME FedWatch 기준 1월 FOMC 25bp 이상 인상 확률이 전주 70%에서 12/18 기준 82~83%까지 급등했다[2][5][6].",
+  "이 여파로 12/15(화) 뉴욕 3대 지수가 1%대 급락했지만, 트럼프 대통령이 시진핑 주석에게 '중국에 반도체를 더 수출할 의향이 있다'고 말했다는 보도(12/16)와 마이크론-애플 85억달러 메모리 공급계약 발표가 겹치며 12/17(목)·12/18(금) 필라델피아반도체지수 5%대 급등을 동반한 랠리가 이어져 주간 기준 S&P500 +4.5%, 나스닥 +6.8%, 다우 +2.2% 상승했다[6][7][8][9][10][30][32].",
+  "코스피는 월요일(12/14) 5,131에서 금요일(12/18) 5,150으로 주간 +0.37% 마감했지만 하루 변동폭이 2~3%대에 달하는 변동장이 이어졌고, 외국인은 닷새 연속 순매도(주간 합산 약 5조9,582억원)를 이어갔으며 원/달러는 월요일 1,322.3원에서 목요일 1,344.8원까지 올랐다[12][13][14][15][16][17][20]."
+ ],
+ "releases": [
+  {
+   "series": "PPIFIS",
+   "name": "PPI 전월비 (11월)",
+   "release_date": "2026-12-15",
+   "period": "2026-11-01",
+   "consensus": -0.2,
+   "consensus_source": 2,
+   "impact": "neutral",
+   "interpretation": "헤드라인 PPI 전월비는 예상보다도 더 낮아져(-0.1%, 예상 -0.2%) 서프라이즈가 크지 않았지만, 같은 날 근원 PPI가 예상을 웃돌면서 시장의 관심은 헤드라인보다 근원 쪽으로 쏠렸다."
+  },
+  {
+   "series": "PPI_YOY",
+   "name": "PPI 전년비 (11월)",
+   "release_date": "2026-12-15",
+   "period": "2026-11-01",
+   "consensus": 5.9,
+   "consensus_source": 2,
+   "actual": 5.7,
+   "previous": 6.3,
+   "actual_source": 1,
+   "unit": "%",
+   "impact": "neutral",
+   "interpretation": "PPI 전년비는 전월(6.3%)보다 낮아져 예상(5.9%)보다도 둔화됐지만, 근원 지표가 반대로 올라 둔화 흐름을 그대로 신뢰하기는 이르다는 평가다."
+  },
+  {
+   "series": "CORE_PPI_MOM",
+   "name": "근원 PPI 전월비 (11월)",
+   "release_date": "2026-12-15",
+   "period": "2026-11-01",
+   "consensus": 0.2,
+   "consensus_source": 2,
+   "actual": 0.4,
+   "previous": 0.5,
+   "actual_source": 2,
+   "unit": "%",
+   "impact": "negative",
+   "interpretation": "근원 PPI 전월비가 예상(0.2%)의 두 배인 0.4%로 나오면서, 같은 날 윌리엄스 뉴욕 연은 총재의 매파적 발언과 겹쳐 FedWatch 1월 인상 확률 급등의 직접적인 계기가 됐다."
+  },
+  {
+   "series": "CORE_PPI_YOY",
+   "name": "근원 PPI 전년비 (11월)",
+   "release_date": "2026-12-15",
+   "period": "2026-11-01",
+   "consensus": 5.1,
+   "consensus_source": 2,
+   "actual": 4.9,
+   "previous": 4.8,
+   "actual_source": 2,
+   "unit": "%",
+   "impact": "negative",
+   "interpretation": "근원 PPI 전년비가 전월보다 소폭 올라, 서비스 비용 중심으로 물가 압력이 쉽게 꺾이지 않고 있음을 보여준다."
+  },
+  {
+   "series": "RSAFS",
+   "name": "소매판매 전월비 (11월)",
+   "release_date": "2026-12-16",
+   "period": "2026-11-01",
+   "consensus": 0.0,
+   "consensus_source": 3,
+   "impact": "neutral",
+   "interpretation": "헤드라인 소매판매는 예상과 같은 보합(0.0%)이었지만 GDP와 직결되는 근원 통제그룹 판매는 추정치를 웃돌아, 연말 소비 자체는 아직 꺾이지 않았다는 해석이 나온다."
+  },
+  {
+   "series": "ICSA",
+   "name": "신규 실업수당 청구 (12/12 종료주)",
+   "release_date": "2026-12-17",
+   "period": "2026-12-12",
+   "consensus": null,
+   "consensus_source": null,
+   "impact": "neutral",
+   "interpretation": "12/12 종료주 신규 실업수당 청구는 이번 조사 시점까지 시장 컨센서스가 공개되지 않은 상태였고, 직전 주(12/5 종료주)는 19만3천건으로 전주보다 늘었지만 4주 이동평균은 오히려 낮아지는 흐름이었다."
+  }
+ ],
+ "fomc": {
+  "next_meeting": {
+   "date": "2027-01-27",
+   "announce_kst": "2027-01-28T04:00:00+09:00",
+   "probabilities": [
+    {
+     "outcome": "hike25",
+     "pct": 83
+    },
+    {
+     "outcome": "hold",
+     "pct": 17
+    }
+   ],
+   "probabilities_week_ago": [
+    {
+     "outcome": "hike25",
+     "pct": 70
+    },
+    {
+     "outcome": "hold",
+     "pct": 30
+    }
+   ],
+   "view": "hike25",
+   "confidence": "medium",
+   "rationale": [
+    "12/15 근원 PPI가 예상(전월비 0.2%)의 두 배인 0.4%로 나오고 같은 날 뉴욕 연은 윌리엄스 총재가 내년에도 추가 긴축이 필요할 수 있다고 발언하면서, CME FedWatch 기준 1월 25bp 이상 인상 확률이 전주 70%에서 82~83%까지 급등했다.",
+    "달러인덱스(DXY)가 8주 연속 주간 상승하며 21개월 만의 고점(105.76)을 기록해, 시장이 연준의 긴축 기조가 당분간 이어질 것으로 보고 있음을 보여준다.",
+    "12/23일 11월 PCE·근원 PCE와 3분기 GDP 확정치가 이번 주 직후 발표될 예정이어서, 그 결과에 따라 FedWatch 확률이 다시 흔들릴 여지가 남아 있다."
+   ],
+   "watch_points": [
+    "12/23일 11월 PCE·근원 PCE 및 3분기 GDP 확정치",
+    "1/13일 예정된 12월 CPI 발표",
+    "1/26~27일 FOMC에서 노동시장 냉각 신호와 물가 재가속 신호를 연준이 어떻게 저울질하는지"
+   ]
+  }
+ },
+ "market_impact": [
+  {
+   "asset": "us_equities",
+   "direction": "up",
+   "text": "S&P500은 12/14(월) 6,984.58(-1.2%)로 출발해 12/15(화) PPI·연준 발언에 6,893.46(-1.3%)까지 밀렸으나, 12/16(수) 6,974.08(+1.2%)로 반등한 뒤 12/17(목) 7,196.60(+3.2%)·12/18(금) 7,301.33(+1.5%)로 급등해 주간(월→금) 기준 +4.5% 올랐다. 나스닥 종합지수는 같은 기간 23,308.75→24,888.18로 +6.8%, 다우존스는 48,499.55→49,574.63으로 +2.2% 상승했다."
+  },
+  {
+   "asset": "us_rates",
+   "direction": "up",
+   "text": "美 10년물 국채금리는 12/14 4.86%에서 12/15 4.84%로 잠시 내렸다가, PPI 서프라이즈와 FedWatch 확률 급등을 반영하며 12/16 4.90%, 12/17 4.99%까지 올랐다. 2년물도 같은 기간 4.72%에서 4.81%로 올라 단기 긴축 기대를 더 직접적으로 반영했다."
+  },
+  {
+   "asset": "usd",
+   "direction": "up",
+   "text": "달러인덱스(DXY)는 12/14 105.89(+0.38%)로 8주 연속 주간 상승을 이어갔고, 12/10에는 장중 21개월 만의 고점(105.76)을 기록했다. 매파적 FedWatch 재평가가 달러 강세의 주된 배경이다."
+  },
+  {
+   "asset": "krw",
+   "direction": "down",
+   "text": "원/달러는 12/14(월) 서울장 종가 1,322.3원에서 12/17(목) 1,344.8원까지 올랐고(주중 +22.5원), 12/15(화)에는 PPI·연준 발언 충격으로 하루 만에 22원 넘게 급등하기도 했다. 12/18(금) 정규장 종가는 이번 조사 시점까지 확인되지 않았다."
+  }
+ ],
+ "fx": {
+  "headline": "근원 PPI 서프라이즈·월리엄스 매파 발언에 달러 8주 연속 강세, 원/달러 주중 22원 넘게 상승",
+  "numbers": [
+   {
+    "text": "원/달러 12/14(월) 1,322.3원 → 12/17(목) 1,344.8원(주중 +22.5원, +1.70%), 12/18(금) 종가는 확인하지 못함",
+    "source": 17
+   },
+   {
+    "text": "달러인덱스(DXY) 12/14 105.89(+0.38%), 8주 연속 주간 상승·21개월 만의 고점(12/10, 105.76)",
+    "source": 22
+   },
+   {
+    "text": "한미 정책금리 상단 기준 격차 1.00%p 유지(한은 3.25% vs 美 4.00~4.25%)",
+    "source": 47
+   },
+   {
+    "text": "코스피 외국인 순매도 주간 합산 약 5조9,582억원(월~금 닷새 연속)",
+    "source": 12
+   }
+  ],
+  "drivers": [
+   {
+    "factor": "근원 PPI 서프라이즈·윌리엄스 매파 발언",
+    "effect": "krw_weak",
+    "text": "FedWatch 1월 인상 확률이 급등하며 달러 전반이 강세를 보여 원화에도 약세 압력을 키웠다."
+   },
+   {
+    "factor": "달러인덱스 8주 연속 주간 상승",
+    "effect": "krw_weak",
+    "text": "美 통화정책 긴축 기대가 누적되며 달러 강세 추세가 이어졌다."
+   },
+   {
+    "factor": "美 반도체 랠리에 따른 위험선호 회복",
+    "effect": "krw_strong",
+    "text": "12/17~18 반도체주 급등과 뉴욕증시 랠리가 원화에 부분적인 지지 요인으로 작용했다."
+   },
+   {
+    "factor": "코스피 외국인 순매도 지속",
+    "effect": "krw_weak",
+    "text": "월~금 닷새 연속 순매도가 이어지며 환전 수요를 통해 원화 약세 압력을 더했다."
+   }
+  ],
+  "hedge": "한미 금리差가 1.00%p로 유지된 가운데 달러인덱스까지 8주 연속 상승하며, 환헤지 비용(스왑포인트) 부담이 쉽게 줄지 않는 환경이 이어지고 있다.",
+  "flows": "코스피 외국인 순매도는 월~금 닷새 연속(12/14 -1조720억원, 12/15 -3조1,283억원, 12/16 -8,713억원, 12/17 -2,805억원, 12/18 -6,061억원) 이어져 주간 합산 약 5조9,582억원에 달했다. 국민연금-한국은행 외환스와프(650억달러 한도)와 전략적 환헤지 비율 조정(15%)은 모두 2026년 말 만료를 앞두고 있으나, 이번 주에도 2027년 연장 여부에 대한 새 발표는 확인되지 않았다.",
+  "watch_next": [
+   "1/27 FOMC 결과 및 FedWatch 확률 추가 변화",
+   "국민연금-한국은행 외환스와프·전략적 환헤지 비율 조정의 2027년 연장 여부"
+  ]
+ },
+ "institution_impact": [
+  {
+   "institution": "securities",
+   "text": "美 장기금리가 주중 올라 채권 평가손 부담이 커졌고, 코스피 변동성 확대로 거래대금은 늘었을 것으로 추정되며, FedWatch 인상 확률 급등으로 단기 조달비용 부담도 이어졌다.",
+   "points": [
+    {
+     "topic": "trading",
+     "direction": "negative",
+     "text": "美 10년물 국채금리가 12/14 4.86%에서 12/17 4.99%로 주중 0.13%p 올라, 보유 장기채 포지션의 평가손 부담이 커지는 방향이었다.",
+     "source": 11
+    },
+    {
+     "topic": "brokerage",
+     "direction": "mixed",
+     "text": "코스피가 화요일 -2.36%, 목요일 +2.26%로 하루 변동폭이 2%대를 넘나들며 거래대금이 늘었을 것으로 추정되나, 이번 조사로 구체적인 일별 거래대금은 확인하지 못했다.",
+     "source": [
+      13,
+      15
+     ]
+    },
+    {
+     "topic": "ib",
+     "direction": "negative",
+     "text": "CME FedWatch 1월 추가 인상 확률이 전주 70%에서 82~83%까지 급등해, 단기 발행금리 부담이 이어지는 구간이다.",
+     "source": 5
+    },
+    {
+     "topic": "wm",
+     "direction": "positive",
+     "text": "연방기금금리가 4.00~4.25%로 유지된 가운데 주중 변동성까지 커져, 확정금리 상품과 대기자금으로의 이동 유인이 이어질 수 있는 환경이다.",
+     "source": 47
+    }
+   ]
+  },
+  {
+   "institution": "lp",
+   "text": "美 장기금리 상승으로 듀레이션 갭 방향에 따라 보험사 손익이 엇갈렸고, 9월 말 기준 K-ICS 비율이 이번 주 새로 확인됐다.",
+   "points": [
+    {
+     "topic": "duration_gap",
+     "direction": "mixed",
+     "text": "美 10년물이 12/14 4.86%에서 12/17 4.99%로 올라, **듀레이션 갭이 음(−)인 보험사는** 순자산에 유리했고 **갭이 양(+)인 보험사는** 반대로 불리했다. 업권 전체 갭 부호는 출처로 확인하지 못해 direction은 mixed로 둔다.",
+     "source": 11
+    },
+    {
+     "topic": "kics",
+     "direction": "negative",
+     "text": "금감원 발표에 따르면 9월 말 기준 경과조치 적용 후 K-ICS 비율은 214.9%로 전분기(215.2%) 대비 0.3%p 하락했다(생보 206.0%·손보 230.7%). 주가 하락 영향으로 가용자본이 27.3조원(-7.2%) 줄어든 영향이다.",
+     "source": 27
+    },
+    {
+     "topic": "allocation",
+     "direction": "neutral",
+     "text": "한미 정책금리 격차가 1.00%p로 전주와 같은 수준을 유지해, 환헤지 후 수익률 기준 국내 장기채 대비 해외채권의 상대 매력에는 큰 변화가 없었다.",
+     "source": 47
+    },
+    {
+     "topic": "fx_hedge",
+     "direction": "negative",
+     "text": "달러인덱스가 8주 연속 주간 상승하며 21개월 만의 고점을 기록해 환헤지 비용 부담이 이어지는 구간이다. 국민연금-한국은행 외환스와프(650억달러)와 전략적 환헤지 비율 조정(15%)은 2026년 말 만료를 앞두고 있다.",
+     "source": [
+      22,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "institution": "gp",
+   "text": "코스피 변동성 확대 속에 주식형 펀드 평가액이 출렁였고, 금리형 상품 수요는 유지되는 한편 에너지 관련 대안투자 환경은 다소 개선됐다.",
+   "points": [
+    {
+     "topic": "flows",
+     "direction": "neutral",
+     "text": "코스피 외국인 순매도가 월~금 닷새 연속 이어져 주간 합산 약 5조9,582억원에 달해, 주식형 자금의 단기 유출 압력이 컸다.",
+     "source": 12
+    },
+    {
+     "topic": "fees",
+     "direction": "mixed",
+     "text": "코스피가 화요일 -2.36%까지 밀렸다가 목요일 +2.26%로 반등하는 등 주중 변동성이 컸던 만큼, 반도체 비중이 높은 주식형 펀드의 주간 평가액도 등락이 컸을 것으로 추정된다.",
+     "source": [
+      13,
+      15
+     ]
+    },
+    {
+     "topic": "products",
+     "direction": "neutral",
+     "text": "정책금리가 4.00~4.25%로 유지되는 가운데, 이번 주 관련 신상품 출시 소식은 확인하지 못했다.",
+     "source": 47
+    },
+    {
+     "topic": "alternatives",
+     "direction": "positive",
+     "text": "WTI·브렌트유가 주간 각각 약 6%·5% 반등했고 EIA 재고도 깜짝 감소세로 전환해, 에너지 관련 대안투자 환경은 지난주 대비 개선되는 방향이다.",
+     "source": [
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "기본 · 1월 추가 인상 현실화",
+   "probability": 60,
+   "text": "FedWatch 기준 1월 25bp 인상 확률이 82~83%까지 오른 만큼, 12/23 PCE·GDP 확정치가 큰 서프라이즈를 주지 않는 한 이 경로가 유지될 가능성이 크다는 평가다."
+  },
+  {
+   "name": "노동시장 냉각 확인·인상 보류",
+   "probability": 25,
+   "text": "11월 고용 쇼크 이후 노동시장 둔화 신호가 추가로 쌓이면, 연준이 1월에는 인상을 보류할 가능성도 배제할 수 없다."
+  },
+  {
+   "name": "매파 서프라이즈·50bp 베팅 재부각",
+   "probability": 15,
+   "text": "12/23 PCE나 1월 지표가 추가로 예상을 웃돌면, 더 매파적인 커뮤니케이션이나 50bp 인상 베팅이 다시 힘을 받을 수 있다."
+  }
+ ],
+ "interview_insights": [
+  {
+   "question": "11월 근원 PPI가 예상을 웃돌자마자 FedWatch 인상 확률이 70%대에서 82%까지 급등한 이유는?",
+   "answer_points": "PPI는 CPI에 앞서 발표되는 생산자물가로 소비자물가 경로를 예고하는 선행지표 성격이 있다는 점, 그리고 같은 날 뉴욕 연은 윌리엄스 총재의 매파적 발언이 겹치며 시장이 1월 추가 인상 가능성을 더 적극적으로 반영했다는 점을 짚는다."
+  },
+  {
+   "question": "트럼프 대통령의 원론적인 '중국 반도체 수출 확대' 발언 하나로 필라델피아반도체지수가 5%대 급등한 이유는?",
+   "answer_points": "구체적인 규제 변경이 없었음에도 시장이 정책 기대만으로 크게 반응한 점, 그리고 마이크론-애플 85억달러 계약이라는 실질적 수요 확인 뉴스가 같은 날 겹쳤다는 점을 함께 설명한다."
+  },
+  {
+   "question": "코스피가 이번 주 하루 2~3%대 급락·급등을 오가면서도 주간으로는 +0.37%에 그친 이유는?",
+   "answer_points": "화요일 매파적 물가 서프라이즈로 급락한 뒤 목요일 반도체 훈풍으로 급반등하며 두 상반된 충격이 서로 상쇄됐다는 점, 그리고 그 와중에도 외국인은 닷새 내내 순매도를 이어갔다는 점을 짚는다."
+  }
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "title": "November 2026 PPI eases to 5.7% y/y (StockAnalysis)",
+   "url": "https://stockanalysis.com/news/ppi-inflation-november-2026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 2,
+   "title": "US November PPI 5.7% vs 5.9% expected (investinglive)",
+   "url": "https://investinglive.com/news/us-november-ppi-vs-5-9-expected/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 3,
+   "title": "US retail sales unchanged in November (StockAnalysis)",
+   "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 4,
+   "title": "Initial Jobless Claims economic calendar (Finviz, IJCUSA)",
+   "url": "https://finviz.com/calendar/economic/detail/IJCUSA",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 5,
+   "title": "Fed decision odds snapshot (defirate.com, Jan 27 2027 meeting, as of 2026-12-18)",
+   "url": "https://defirate.com/odds/fed-decision/snapshot/latest/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 6,
+   "title": "Oracle jumps but US stocks close down as energy, PPI, Williams weigh (newstribune, 2026-12-16)",
+   "url": "https://www.newstribune.com/news/2026/dec/16/oracle-jumps-but-us-stocks-close-down-as-energy/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 7,
+   "title": "How major US stock indexes fared Monday 12/14/2026 (La Nacion)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 8,
+   "title": "How major US stock indexes fared Wednesday 12/16/2026 (La Nacion)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 9,
+   "title": "How major US stock indexes fared Thursday 12/17/2026 (La Nacion)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 10,
+   "title": "How major US stock indexes fared Friday 12/18/2026 (La Nacion)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 11,
+   "title": "10-Year Treasury Constant Maturity Rate (FRED, DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 12,
+   "title": "KB Think today-pick 마감시황 (2026-12-14)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261214-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 13,
+   "title": "KB Think today-pick 마감시황 (2026-12-15)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261215-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 14,
+   "title": "KB Think today-pick 마감시황 (2026-12-16)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261216-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 15,
+   "title": "KB Think today-pick 마감시황 (2026-12-17)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261217-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 16,
+   "title": "KB Think today-pick 마감시황 (2026-12-18)",
+   "url": "https://kbthink.com/investment/today-pick/2612/261218-2.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 17,
+   "title": "[환율 전망] KB Think FX daily, 12/14 종가 보도 (2026-12-15)",
+   "url": "https://kbthink.com/investment/fx/daily/261215.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 18,
+   "title": "[환율 전망] KB Think FX daily, 12/15 종가 보도 (2026-12-16)",
+   "url": "https://kbthink.com/investment/fx/daily/261216.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 19,
+   "title": "[환율 전망] KB Think FX daily, 12/16 종가 보도 (2026-12-17)",
+   "url": "https://kbthink.com/investment/fx/daily/261217.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 20,
+   "title": "[환율 전망] KB Think FX daily, 12/17 종가 보도 (2026-12-18)",
+   "url": "https://kbthink.com/investment/fx/daily/261218.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 21,
+   "title": "[환율 전망] KB Think FX daily, 12/11 종가 보도 (2026-12-14)",
+   "url": "https://kbthink.com/investment/fx/daily/261214.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 22,
+   "title": "US dollar rally takes a breather after hitting 21-month high (fxstreet, 2026-12-11)",
+   "url": "https://www.fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 23,
+   "title": "Oil Prices Plummet on Netanyahu's Ousting and a House Resolution to Halt the Iran War (IBTimes, 2026-12-11)",
+   "url": "https://www.ibtimes.com/oil-prices-fall-iran-war-strait-hormuz-risks-3810773",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 24,
+   "title": "WTI Crude Oil (Trading Economics commodity page)",
+   "url": "https://tradingeconomics.com/commodity/crude-oil",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 25,
+   "title": "Brent Crude Oil (Trading Economics commodity page)",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 26,
+   "title": "US crude inventories draw, EIA weekly report (Unusual Whales, 2026-12-16)",
+   "url": "https://unusualwhales.com/news/us-crude-inventories-draw-eia-weekly-report-2026-12-16",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 27,
+   "title": "보험사 가용자본 27조 감소…지급여력비율 214.9% (뉴스투데이, 2026-12-10)",
+   "url": "https://www.news2day.co.kr/article/20261210500190",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 28,
+   "title": "국민연금 뉴프레임워크, 전략적 환헤지 비율 15%로 상향 (경향신문, 2026-04-14)",
+   "url": "https://www.khan.co.kr/article/202604142034001/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 29,
+   "title": "국민연금-한국은행 외환스와프 2026년 말까지 연장, 650억달러 (fnnews, 2025-12-15)",
+   "url": "https://www.fnnews.com/news/202512151831035437",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 30,
+   "title": "Micron and Apple expand partnership with American-made memory (Apple Newsroom, 2026-12-16)",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 31,
+   "title": "Trump Says China Should Rely on US AI Chips (IBTimes UK, 2026-12-15)",
+   "url": "https://www.ibtimes.co.uk/trump-china-us-ai-chips-export-controls-senators-nvidia-1838892",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 32,
+   "title": "China's Xi Jinping says Trump told him the US could export more computing chips to China (KTAR, 2026-12-16)",
+   "url": "https://ktar.com/national-news/chinas-xi-jinping-says-donald-trump-told-him-the-us-could-export-more-computing-chips-to-china",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 33,
+   "title": "셀트리온, 美 AET학회서 신약 비임상 결과 공개…CT-P77 효능 확인 (머니투데이, 2026-12-16)",
+   "url": "https://www.mt.co.kr/article/2026121608475259990",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 34,
+   "title": "한미약품, 제넨텍서 '벨바라페닙' 권리 반환…계약금은 유지 (머니투데이, 2026-09-29)",
+   "url": "https://news.mtn.co.kr/news-detail/2026092918181984047",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 35,
+   "title": "Tech firms say they busted recruitment campaign for Russia's war in Ukraine (Al Jazeera, 2026-12-16)",
+   "url": "https://www.aljazeera.com/news/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 36,
+   "title": "Anthropic Rises 5.5% as 303M Shares Unlock on Lockup Day (fourweekmba, 2026-12-15)",
+   "url": "https://fourweekmba.com/ai-anthropic-rises-5-5-as-303m-shares-unlock-on-lockup-day/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 37,
+   "title": "Anthropic (ANT) stock: can Nasdaq-100 demand absorb a $37 billion unlock (coincentral, 2026-12)",
+   "url": "https://coincentral.com/anthropic-ant-stock-can-nasdaq-100-demand-absorb-a-37-billion-unlock/",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 38,
+   "title": "Claude Partner Network 리셀러 프로그램 소개 (Anthropic/Claude, 2026-12-14)",
+   "url": "https://claude.com/ko/resources/articles/introducing-reseller-program",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 39,
+   "title": "레인보우로보틱스 (277810) 시세 (Investing.com)",
+   "url": "https://kr.investing.com/equities/rainbow-robotics",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 40,
+   "title": "두산로보틱스 (454910) 시세 (Investing.com)",
+   "url": "https://kr.investing.com/equities/doosan-robotics",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 41,
+   "title": "삼성전자, CES 2027서 첫 공개…폴더블폰 기술로 로봇 손 구현 (CEO스코어데일리, 2026-11-30)",
+   "url": "https://ceoscoredaily.com/page/view/2026113017124050322",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 42,
+   "title": "서울 아파트 매매가격 0.05%↓…낙폭 키우며 2주째 하락 (비즈워치, 2026-12-11)",
+   "url": "https://news.bizwatch.co.kr/article/real_estate/2026/12/11/0026",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 43,
+   "title": "강남發 집값 하락…일시적 조정인가, 대세 하락인가 (뉴시스, 2026-12-04)",
+   "url": "https://newsis.com/view/NISX20261204_0003895717",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 44,
+   "title": "부동산원 주간 동향…강남3구·한강벨트 약세에 중하위권 상승세도 둔화 (한국경제TV, 2026-12)",
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452308",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 45,
+   "title": "삼성바이오로직스, 4343억원 규모 위탁생산 수주 (데일리메디/딜사이트, 2026-11)",
+   "url": "https://dealsite.co.kr/articles/172469",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 46,
+   "title": "VIX (CBOE Volatility Index) (FRED, VIXCLS)",
+   "url": "https://fred.stlouisfed.org/series/VIXCLS",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 47,
+   "title": "Federal Funds Target Range - Upper Limit (FRED, DFEDTARU)",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "accessed": "2026-12-19"
+  },
+  {
+   "id": 48,
+   "title": "코스피, AI 투자 불확실성에 2%대 하락… 반도체주 약세 [MTN 마감시황] (머니투데이방송, 2026-12-15)",
+   "url": "https://news.mtn.co.kr/article/2026121516010691197",
+   "accessed": "2026-12-19"
+  }
+ ]
+}
